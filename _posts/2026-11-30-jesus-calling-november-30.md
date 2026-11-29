@@ -76,7 +76,7 @@ Choose a regular time, keep a simple journal, and read Scripture each day.
 ## Devotional Navigation & Related Reflections
 
 * **Previous Reflection:** [Jesus Calling November 29: The First Sunday of Advent and a Hope That Waits](/jesus-calling-november-29/)
-* **Next Reflection:** *This concludes the November 2026 companion reflection series. Explore all 30 reflections on the hub page below.*
+* **Next Reflection:** [Jesus Calling December 1: Slowing Down in a Rushed Season](/jesus-calling-december-1/)
 * **Related Reflection:** [Jesus Calling November 1: The Gift of an Unhurried Hour](/jesus-calling-november-1/)
 * **Related Reflection:** [Jesus Calling November 20: Counting the Small Mercies](/jesus-calling-november-20/)
 * **Series Hub:** [Explore all November 2026 devotional reflections on the November Hub Page](/jesus-calling-november-2026/)
