@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 30, 2026: Stepping Into the New Year With God"
+meta_title: "Jesus Calling Dec 30, 2026: Stepping Into New Year"
 date: 2026-12-30 07:00:00 +0000
 permalink: /jesus-calling-december-30/
 breadcrumb_title: "December 30"
-description: "A Jesus Calling December 30 companion reflection on facing the new year with trust, with Isaiah 43:18-19 and Psalm 90:12."
+description: "Jesus Calling Dec 30 reflection on facing the new year with trust and wisdom. Rely on God making streams in the desert with Isaiah 43:19 and Psalm 90:12."
+meta_description: "Jesus Calling Dec 30 reflection on facing the new year with trust and wisdom. Rely on God making streams in the desert with Isaiah 43:19 and Psalm 90:12."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 30 Devotional","Stepping Into New Year","Isaiah 43 19","Psalm 90 12","New Year Devotional"]
 keywords: "Jesus Calling December 30 2026, Jesus Calling December 30, new year devotional, new year Bible verse, Isaiah 43 19, Psalm 90 12, stepping into the new year"

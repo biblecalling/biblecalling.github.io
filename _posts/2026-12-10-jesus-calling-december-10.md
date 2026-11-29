@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 10, 2026: Comfort for a Hard Season"
+meta_title: "Jesus Calling Dec 10, 2026: Comfort for Weary Hearts"
 date: 2026-12-10 07:00:00 +0000
 permalink: /jesus-calling-december-10/
 breadcrumb_title: "December 10"
-description: "A Jesus Calling December 10 companion reflection offering God's comfort to the weary and hurting, with Isaiah 40:1."
+description: "A Jesus Calling Dec 10 companion reflection offering God's tender comfort to the weary and grieving during the busy holiday season, with Isaiah 40:1."
+meta_description: "A Jesus Calling Dec 10 companion reflection offering God's tender comfort to the weary and grieving during the busy holiday season, with Isaiah 40:1."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 10 Devotional","Comfort Verse","Gods Comfort","Hope in Hard Times","Daily Devotional"]
 keywords: "Jesus Calling December 10 2026, Jesus Calling December 10, comfort verse, God's comfort, hope in hard times, Isaiah 40 1, holiday grief"

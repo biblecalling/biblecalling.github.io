@@ -1,0 +1,139 @@
+{% assign schema_desc = page.meta_description | default: page.description | default: page.excerpt | strip_html | strip_newlines | truncate: 160 %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "{{ site.url }}{{ site.baseurl }}{{ page.url }}#article",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "{{ site.url }}{{ site.baseurl }}/#website",
+        "name": {{ site.title | jsonify }},
+        "url": "{{ site.url }}{{ site.baseurl }}/"
+      },
+      "headline": {{ page.title | jsonify }},
+      "description": {{ schema_desc | jsonify }},
+      "url": "{{ site.url }}{{ site.baseurl }}{{ page.url }}",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "{{ site.url }}{{ site.baseurl }}{{ page.url }}"
+      },
+      "datePublished": "{{ page.date | date_to_xmlschema }}",
+      "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Organization",
+        "name": {{ page.author | default: site.author.name | jsonify }},
+        "url": "{{ site.url }}{{ site.baseurl }}/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": {{ site.title | jsonify }},
+        "url": "{{ site.url }}{{ site.baseurl }}/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "{{ site.url }}{{ site.baseurl }}/assets/images/biblelogo.webp",
+          "width": 600,
+          "height": 200
+        }
+      },
+      {% if page.image %}
+      "image": {
+        "@type": "ImageObject",
+        "url": "{{ page.image | absolute_url }}"
+      },
+      {% elsif site.og_image %}
+      "image": {
+        "@type": "ImageObject",
+        "url": "{{ site.og_image | absolute_url }}"
+      },
+      {% endif %}
+      "keywords": {{ page.keywords | default: page.tags | join: ', ' | jsonify }}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ site.url }}{{ site.baseurl }}{{ page.url }}#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "{{ site.url }}{{ site.baseurl }}/"
+        },
+        {% if page.url contains '/jesus-calling-december-' and page.url != '/jesus-calling-december-2026/' %}
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Jesus Calling",
+          "item": "{{ site.url }}{{ site.baseurl }}/categories/jesus-calling/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "December 2026",
+          "item": "{{ site.url }}{{ site.baseurl }}/jesus-calling-december-2026/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": {{ page.breadcrumb_title | default: page.title | jsonify }},
+          "item": "{{ site.url }}{{ site.baseurl }}{{ page.url }}"
+        }
+        {% elsif page.url contains '/jesus-calling-november-' and page.url != '/jesus-calling-november-2026/' %}
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Jesus Calling",
+          "item": "{{ site.url }}{{ site.baseurl }}/categories/jesus-calling/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "November 2026",
+          "item": "{{ site.url }}{{ site.baseurl }}/jesus-calling-november-2026/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": {{ page.breadcrumb_title | default: page.title | jsonify }},
+          "item": "{{ site.url }}{{ site.baseurl }}{{ page.url }}"
+        }
+        {% elsif page.url contains '/jesus-calling-october-' and page.url != '/jesus-calling-october-2026/' %}
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Jesus Calling",
+          "item": "{{ site.url }}{{ site.baseurl }}/categories/jesus-calling/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "October 2026",
+          "item": "{{ site.url }}{{ site.baseurl }}/jesus-calling-october-2026/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": {{ page.breadcrumb_title | default: page.title | jsonify }},
+          "item": "{{ site.url }}{{ site.baseurl }}{{ page.url }}"
+        }
+        {% else %}
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "{{ page.categories.first | default: 'Daily Devotional' }}",
+          "item": "{{ site.url }}{{ site.baseurl }}/categories/{{ page.categories.first | default: 'daily-devotional' | slugify }}/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": {{ page.breadcrumb_title | default: page.title | jsonify }},
+          "item": "{{ site.url }}{{ site.baseurl }}{{ page.url }}"
+        }
+        {% endif %}
+      ]
+    }
+  ]
+}
+</script>

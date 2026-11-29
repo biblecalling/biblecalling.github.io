@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 11, 2026: Kindness at the Family Table"
+meta_title: "Jesus Calling Dec 11, 2026: Kindness in Family"
 date: 2026-12-11 07:00:00 +0000
 permalink: /jesus-calling-december-11/
 breadcrumb_title: "December 11"
-description: "A Jesus Calling December 11 companion reflection on kindness and forgiveness in family gatherings, with Ephesians 4:32."
+description: "Jesus Calling Dec 11 reflection on kindness and forgiveness at the family table. Bring gracious humility to holiday gatherings with Ephesians 4:32."
+meta_description: "Jesus Calling Dec 11 reflection on kindness and forgiveness at the family table. Bring gracious humility to holiday gatherings with Ephesians 4:32."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 11 Devotional","Kindness Bible Verse","Family Gatherings","Ephesians 4 32","Daily Devotional"]
 keywords: "Jesus Calling December 11 2026, Jesus Calling December 11, kindness Bible verse, family gatherings, Ephesians 4 32, forgiveness at Christmas, tenderhearted"

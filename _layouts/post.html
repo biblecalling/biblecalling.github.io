@@ -5,6 +5,8 @@ layout: default
 <!-- Reading Progress Bar -->
 <div id="reading-progress-bar" class="reading-progress-bar" aria-hidden="true"></div>
 
+{% include article-schema.html %}
+
 <article class="article-wrapper">
   <!-- Article Header -->
   <header class="article-header">
@@ -67,6 +69,11 @@ layout: default
           <p class="article-lead">{{ page.description }}</p>
         </div>
       {% endif %}
+
+      <!-- Top Social Share Bar -->
+      <div class="article-share-top" style="margin-top: 1.25rem;">
+        {% include share-buttons.html %}
+      </div>
     </div>
   </header>
 

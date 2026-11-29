@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 15, 2026: Hope for Those Who Grieve at Christmas"
+meta_title: "Jesus Calling Dec 15, 2026: Hope in Holiday Grief"
 date: 2026-12-15 07:00:00 +0000
 permalink: /jesus-calling-december-15/
 breadcrumb_title: "December 15"
-description: "A Jesus Calling December 15 companion reflection offering gentle hope in grief, with Revelation 21:4."
+description: "Jesus Calling Dec 15 companion reflection offering gentle comfort to grieving hearts. Find hope in God wiping away every tear with Revelation 21:4."
+meta_description: "Jesus Calling Dec 15 companion reflection offering gentle comfort to grieving hearts. Find hope in God wiping away every tear with Revelation 21:4."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 15 Devotional","Grief at Christmas","Hope After Loss","Revelation 21 4","Daily Devotional"]
 keywords: "Jesus Calling December 15 2026, Jesus Calling December 15, grief at Christmas, hope after loss, Revelation 21 4, Christian comfort, tears wiped away"

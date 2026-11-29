@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 27, 2026: Going Home Glorifying God Like the Shepherds"
+meta_title: "Jesus Calling Dec 27, 2026: Glorifying God Daily"
 date: 2026-12-27 07:00:00 +0000
 permalink: /jesus-calling-december-27/
 breadcrumb_title: "December 27"
-description: "A Jesus Calling December 27 companion reflection on carrying the joy of Christmas into everyday life, with Luke 2:20."
+description: "A Jesus Calling December 27 reflection on returning to ordinary life and routines with joy and praise, inspired by the shepherds in Luke 2:20 and prayer."
+meta_description: "A Jesus Calling December 27 reflection on returning to ordinary life and routines with joy and praise, inspired by the shepherds in Luke 2:20 and prayer."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 27 Devotional","Shepherds Return","Luke 2 20","Praising God","Ordinary Life Changed"]
 keywords: "Jesus Calling December 27 2026, Jesus Calling December 27, shepherds Christmas, sharing the gospel, Sunday devotional, Luke 2 20, glorifying God"

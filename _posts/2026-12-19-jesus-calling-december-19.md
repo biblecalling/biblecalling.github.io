@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 19, 2026: Living Peaceably as Much as It Depends on You"
+meta_title: "Jesus Calling Dec 19, 2026: Living Peaceably Today"
 date: 2026-12-19 07:00:00 +0000
 permalink: /jesus-calling-december-19/
 breadcrumb_title: "December 19"
-description: "A Jesus Calling December 19 companion reflection on peace in relationships before the holidays, with Romans 12:18."
+description: "A Jesus Calling December 19 companion reflection on pursuing relational peace and grace before the holidays, inspired by Romans 12:18 and daily reflection."
+meta_description: "A Jesus Calling December 19 companion reflection on pursuing relational peace and grace before the holidays, inspired by Romans 12:18 and daily reflection."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 19 Devotional","Living Peaceably","Romans 12 18","Family Peace","Holiday Reconciliation"]
 keywords: "Jesus Calling December 19 2026, Jesus Calling December 19, live at peace, Romans 12 18, family peace, holiday relationship tension, peacemaking"

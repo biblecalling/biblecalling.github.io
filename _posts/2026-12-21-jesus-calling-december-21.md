@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 21, 2026: Light in the Longest Night"
+meta_title: "Jesus Calling Dec 21, 2026: Light in Longest Night"
 date: 2026-12-21 07:00:00 +0000
 permalink: /jesus-calling-december-21/
 breadcrumb_title: "December 21"
-description: "A Jesus Calling December 21 companion reflection on God's light in the darkest days of the year, with John 1:5 and Psalm 139:12."
+description: "A Jesus Calling December 21 reflection on winter solstice and God's light overcoming darkness. Find comfort with John 1:5, Psalm 139:12, and quiet prayer."
+meta_description: "A Jesus Calling December 21 reflection on winter solstice and God's light overcoming darkness. Find comfort with John 1:5, Psalm 139:12, and quiet prayer."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 21 Devotional","Light in the Darkness","Winter Solstice Devotional","John 1 5","Psalm 139 12"]
 keywords: "Jesus Calling December 21 2026, Jesus Calling December 21, winter solstice devotional, light in darkness, Psalm 139 12, John 1 5, longest night reflection"

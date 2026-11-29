@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 4, 2026: Saying Yes Like Mary"
+meta_title: "Jesus Calling Dec 4, 2026: Saying Yes Like Mary"
 date: 2026-12-04 07:00:00 +0000
 permalink: /jesus-calling-december-4/
 breadcrumb_title: "December 4"
-description: "A Jesus Calling December 4 companion reflection on humble trust and surrender, inspired by Mary's response in Luke 1:38."
+description: "A Jesus Calling Dec 4 companion reflection on humble surrender and quiet trust. Learn from Mary taking faithful steps with Luke 1:38 and daily prayer."
+meta_description: "A Jesus Calling Dec 4 companion reflection on humble surrender and quiet trust. Learn from Mary taking faithful steps with Luke 1:38 and daily prayer."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 4 Devotional","Marys Faith","Surrender to God","Christmas Devotional","Daily Devotional"]
 keywords: "Jesus Calling December 4 2026, Jesus Calling December 4, Mary's faith, surrender to God, Christmas devotional, Luke 1 38, Advent trust"

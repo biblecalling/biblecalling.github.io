@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 25, 2026: Born This Day, a Savior"
+meta_title: "Jesus Calling Dec 25, 2026: Born This Day a Savior"
 date: 2026-12-25 07:00:00 +0000
 permalink: /jesus-calling-december-25/
 breadcrumb_title: "December 25"
-description: "A Jesus Calling December 25 Christmas Day companion reflection on the birth of Christ, with Luke 2:11 and Luke 2:14."
+description: "A Jesus Calling December 25 Christmas Day reflection celebrating the birth of Christ. Rejoice in God's gift of peace and goodwill with Luke 2:11 and 2:14."
+meta_description: "A Jesus Calling December 25 Christmas Day reflection celebrating the birth of Christ. Rejoice in God's gift of peace and goodwill with Luke 2:11 and 2:14."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 25 Devotional","Christmas Day","Born This Day","Luke 2 11","Savior Born"]
 keywords: "Jesus Calling December 25 2026, Jesus Calling December 25, Christmas Day devotional, Savior born, Luke 2 11, Luke 2 14, good tidings of great joy"

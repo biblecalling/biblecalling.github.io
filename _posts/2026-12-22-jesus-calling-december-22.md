@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 22, 2026: A Song of Praise Before the Answers Come"
+meta_title: "Jesus Calling Dec 22, 2026: Praise Before Answers"
 date: 2026-12-22 07:00:00 +0000
 permalink: /jesus-calling-december-22/
 breadcrumb_title: "December 22"
-description: "A Jesus Calling December 22 companion reflection on Mary's song of praise, with Luke 1:46–47."
+description: "Jesus Calling Dec 22 companion reflection on Mary's Magnificat and praising God in advance. Anchor your soul in trust with Luke 1:46-47 and daily prayer."
+meta_description: "Jesus Calling Dec 22 companion reflection on Mary's Magnificat and praising God in advance. Anchor your soul in trust with Luke 1:46-47 and daily prayer."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 22 Devotional","Mary's Magnificat","Luke 1 46 47","Praise Before Answers","Advent Song"]
 keywords: "Jesus Calling December 22 2026, Jesus Calling December 22, Mary's song, Magnificat, Luke 1 46 47, praise in uncertainty, trusting God's promises"

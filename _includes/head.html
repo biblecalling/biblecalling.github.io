@@ -1,6 +1,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{% if page.exact_title %}{{ page.title }}{% elsif page.url == '/' %}{{ page.title | default: site.title }}{% elsif page.title %}{% if page.title contains site.title %}{{ page.title }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}{% else %}{{ site.title }} - {{ site.tagline }}{% endif %}</title>
+<title>{% if page.meta_title %}{{ page.meta_title }}{% elsif page.exact_title %}{{ page.title }}{% elsif page.url == '/' %}{{ page.title | default: site.title }}{% elsif page.title %}{% if page.title contains site.title %}{{ page.title }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}{% else %}{{ site.title }} - {{ site.tagline }}{% endif %}</title>
 
 <!-- Google Search Console Verification -->
 <meta name="google-site-verification" content="5rS3sqhLSWjA_1Yh1JU47OHI8tKYJrR4tznPqUFVX94" />
@@ -37,7 +37,7 @@
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 
 <!-- Open Graph / Social Meta Tags -->
-<meta property="og:title" content="{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}">
+<meta property="og:title" content="{% if page.meta_title %}{{ page.meta_title }}{% elsif page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}">
 <meta property="og:description" content="{{ page_desc | escape }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta property="og:site_name" content="{{ site.title }}">
@@ -50,7 +50,7 @@
 
 <!-- Twitter Card Meta Tags -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}">
+<meta name="twitter:title" content="{% if page.meta_title %}{{ page.meta_title }}{% elsif page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}">
 <meta name="twitter:description" content="{{ page_desc | escape }}">
 {% if page.image %}
   <meta name="twitter:image" content="{{ page.image | absolute_url }}">

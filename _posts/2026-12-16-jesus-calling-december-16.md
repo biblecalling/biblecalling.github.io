@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 16, 2026: Hearing God in the Noise"
+meta_title: "Jesus Calling Dec 16, 2026: Hearing God in the Noise"
 date: 2026-12-16 07:00:00 +0000
 permalink: /jesus-calling-december-16/
 breadcrumb_title: "December 16"
-description: "A Jesus Calling December 16 companion reflection on listening for God's gentle voice in a loud season, with 1 Kings 19:12."
+description: "Jesus Calling Dec 16 reflection on hearing God's still small voice in a loud season. Find quiet peace and strength with 1 Kings 19:12 and daily prayer."
+meta_description: "Jesus Calling Dec 16 reflection on hearing God's still small voice in a loud season. Find quiet peace and strength with 1 Kings 19:12 and daily prayer."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 16 Devotional","Hearing God in the Noise","Still Small Voice","1 Kings 19 12","Quiet Time with God"]
 keywords: "Jesus Calling December 16 2026, Jesus Calling December 16, hearing God in the noise, still small voice, 1 Kings 19 12, quiet time with God, hearing God"

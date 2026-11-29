@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 13, 2026: Joy on the Third Sunday of Advent"
+meta_title: "Jesus Calling Dec 13, 2026: Joy on 3rd Advent Sun"
 date: 2026-12-13 07:00:00 +0000
 permalink: /jesus-calling-december-13/
 breadcrumb_title: "December 13"
-description: "A Jesus Calling December 13 companion reflection on lasting joy rooted in God, with Luke 2:10 and Nehemiah 8:10."
+description: "Jesus Calling Dec 13 reflection for the 3rd Sunday of Advent on lasting joy rooted in Christ, not circumstances, with Luke 2:10 and Nehemiah 8:10."
+meta_description: "Jesus Calling Dec 13 reflection for the 3rd Sunday of Advent on lasting joy rooted in Christ, not circumstances, with Luke 2:10 and Nehemiah 8:10."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 13 Devotional","Third Sunday of Advent","Joy of the Lord","Advent Joy","Luke 2 10"]
 keywords: "Jesus Calling December 13 2026, Jesus Calling December 13, third Sunday of Advent, joy of the Lord, Advent joy, Luke 2 10, Nehemiah 8 10"

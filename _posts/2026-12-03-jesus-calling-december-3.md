@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 3, 2026: Preparing the Way in Your Heart"
+meta_title: "Jesus Calling Dec 3, 2026: Preparing Your Heart"
 date: 2026-12-03 07:00:00 +0000
 permalink: /jesus-calling-december-3/
 breadcrumb_title: "December 3"
-description: "A Jesus Calling December 3 companion reflection on clearing room for Christ this Advent, with Isaiah 40:3."
+description: "Jesus Calling Dec 3 reflection on preparing the way for Christ this Advent season. Clear out hurry and noise with Isaiah 40:3, devotion, and prayer."
+meta_description: "Jesus Calling Dec 3 reflection on preparing the way for Christ this Advent season. Clear out hurry and noise with Isaiah 40:3, devotion, and prayer."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 3 Devotional","Prepare the Way","Advent Preparation","Isaiah 40 3","Daily Devotional"]
 keywords: "Jesus Calling December 3 2026, Jesus Calling December 3, prepare the way, Advent preparation, Isaiah 40 3, daily devotional, Christian walk"

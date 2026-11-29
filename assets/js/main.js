@@ -226,36 +226,17 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // 5. Native Share & Copy Link Functionality
-  const nativeShareBtn = document.getElementById('btn-native-share');
-  const copyLinkBtn = document.getElementById('btn-copy-link');
-  const copyToast = document.getElementById('copy-toast');
+  const nativeShareBtns = document.querySelectorAll('.share-native, .js-share-native, #btn-native-share');
+  const copyLinkBtns = document.querySelectorAll('.share-copy, .js-share-copy, #btn-copy-link');
 
   function showToast(message) {
-    if (!copyToast) return;
-    if (message) copyToast.textContent = message;
-    copyToast.classList.add('visible');
-    setTimeout(() => {
-      copyToast.classList.remove('visible');
-    }, 2400);
-  }
-
-  if (nativeShareBtn) {
-    nativeShareBtn.addEventListener('click', async () => {
-      const title = document.title;
-      const text = document.querySelector('meta[name="description"]')?.getAttribute('content') || title;
-      const url = window.location.href;
-
-      if (navigator.share) {
-        try {
-          await navigator.share({ title, text, url });
-        } catch (err) {
-          if (err.name !== 'AbortError') {
-            copyToClipboard(url);
-          }
-        }
-      } else {
-        copyToClipboard(url);
-      }
+    const toasts = document.querySelectorAll('.copy-toast, .js-copy-toast, #copy-toast');
+    toasts.forEach(toast => {
+      if (message) toast.textContent = message;
+      toast.classList.add('visible');
+      setTimeout(() => {
+        toast.classList.remove('visible');
+      }, 2400);
     });
   }
 
@@ -285,11 +266,31 @@ document.addEventListener('DOMContentLoaded', () => {
     document.body.removeChild(input);
   }
 
-  if (copyLinkBtn) {
-    copyLinkBtn.addEventListener('click', () => {
+  nativeShareBtns.forEach(btn => {
+    btn.addEventListener('click', async () => {
+      const title = document.title;
+      const text = document.querySelector('meta[name="description"]')?.getAttribute('content') || title;
+      const url = window.location.href;
+
+      if (navigator.share) {
+        try {
+          await navigator.share({ title, text, url });
+        } catch (err) {
+          if (err.name !== 'AbortError') {
+            copyToClipboard(url);
+          }
+        }
+      } else {
+        copyToClipboard(url);
+      }
+    });
+  });
+
+  copyLinkBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
       copyToClipboard(window.location.href);
     });
-  }
+  });
 
   // 6. Client-Side Search (Used on search.html)
   const searchInput = document.getElementById('search-input');

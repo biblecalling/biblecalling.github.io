@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 6, 2026: The Prince of Peace and the Second Sunday of Advent"
+meta_title: "Jesus Calling Dec 6, 2026: Prince of Peace Advent"
 date: 2026-12-06 07:00:00 +0000
 permalink: /jesus-calling-december-6/
 breadcrumb_title: "December 6"
-description: "A Jesus Calling December 6 companion reflection for the second Sunday of Advent on Jesus as the Prince of Peace, with Isaiah 9:6."
+description: "A Jesus Calling Dec 6 companion reflection for the 2nd Sunday of Advent on Christ the Prince of Peace pushing back darkness, with Isaiah 9:6 and prayer."
+meta_description: "A Jesus Calling Dec 6 companion reflection for the 2nd Sunday of Advent on Christ the Prince of Peace pushing back darkness, with Isaiah 9:6 and prayer."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 6 Devotional","Second Sunday of Advent","Prince of Peace","Advent Peace","Isaiah 9 6"]
 keywords: "Jesus Calling December 6 2026, Jesus Calling December 6, second Sunday of Advent, Prince of Peace, Advent peace, Isaiah 9 6, Sunday devotional"

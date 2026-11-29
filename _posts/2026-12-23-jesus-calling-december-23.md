@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 23, 2026: Nothing Is Impossible With God"
+meta_title: "Jesus Calling Dec 23, 2026: Nothing Is Impossible"
 date: 2026-12-23 07:00:00 +0000
 permalink: /jesus-calling-december-23/
 breadcrumb_title: "December 23"
-description: "A Jesus Calling December 23 companion reflection on trusting God's power, with Luke 1:37."
+description: "A Jesus Calling December 23 reflection on the eve of Christmas Eve: trusting God with the impossible. Surrender your burdens with Luke 1:37 and daily prayer."
+meta_description: "A Jesus Calling December 23 reflection on the eve of Christmas Eve: trusting God with the impossible. Surrender your burdens with Luke 1:37 and daily prayer."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 23 Devotional","Nothing Is Impossible","Luke 1 37","Faith in God","Advent Miracle"]
 keywords: "Jesus Calling December 23 2026, Jesus Calling December 23, nothing is impossible with God, Luke 1 37, miracle of Christmas, trust in God's power"

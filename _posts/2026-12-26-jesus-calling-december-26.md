@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 26, 2026: Treasuring and Pondering After Christmas"
+meta_title: "Jesus Calling Dec 26, 2026: Treasuring & Pondering"
 date: 2026-12-26 07:00:00 +0000
 permalink: /jesus-calling-december-26/
 breadcrumb_title: "December 26"
-description: "A Jesus Calling December 26 companion reflection on quiet after Christmas, with Luke 2:19."
+description: "Jesus Calling Dec 26 companion reflection on post-Christmas quiet, following Mary's example to ponder God's blessings with Luke 2:19 and heartfelt prayer."
+meta_description: "Jesus Calling Dec 26 companion reflection on post-Christmas quiet, following Mary's example to ponder God's blessings with Luke 2:19 and heartfelt prayer."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 26 Devotional","Day After Christmas","Luke 2 19","Ponder in Your Heart","Post-Holiday Reflection"]
 keywords: "Jesus Calling December 26 2026, Jesus Calling December 26, after Christmas devotional, ponder in your heart, post-holiday letdown, Luke 2 19, Mary kept all these things"

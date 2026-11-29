@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 9, 2026: The Joy of Cheerful Giving"
+meta_title: "Jesus Calling Dec 9, 2026: The Joy of Generosity"
 date: 2026-12-09 07:00:00 +0000
 permalink: /jesus-calling-december-9/
 breadcrumb_title: "December 9"
-description: "A Jesus Calling December 9 companion reflection on generosity and giving from the heart, with 2 Corinthians 9:7."
+description: "Jesus Calling Dec 9 reflection on cheerful generosity and giving from the heart. Experience the joy of blessing others with 2 Corinthians 9:7 and prayer."
+meta_description: "Jesus Calling Dec 9 reflection on cheerful generosity and giving from the heart. Experience the joy of blessing others with 2 Corinthians 9:7 and prayer."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 9 Devotional","Cheerful Giver","Christian Generosity","Giving at Christmas","Daily Devotional"]
 keywords: "Jesus Calling December 9 2026, Jesus Calling December 9, cheerful giver, Christian generosity, giving at Christmas, 2 Corinthians 9 7, holiday blessing"

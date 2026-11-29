@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 17, 2026: The Word Who Moved Into Our Neighborhood"
+meta_title: "Jesus Calling Dec 17, 2026: The Word Dwelt Among Us"
 date: 2026-12-17 07:00:00 +0000
 permalink: /jesus-calling-december-17/
 breadcrumb_title: "December 17"
-description: "A Jesus Calling December 17 companion reflection on Jesus as the Word made flesh, with John 1:14."
+description: "A Jesus Calling December 17 reflection on Jesus as the Word made flesh. Discover how Christ enters our daily struggles with John 1:14 and a guided prayer."
+meta_description: "A Jesus Calling December 17 reflection on Jesus as the Word made flesh. Discover how Christ enters our daily struggles with John 1:14 and a guided prayer."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 17 Devotional","The Word Made Flesh","John 1 14","Incarnation","Meaning of Christmas"]
 keywords: "Jesus Calling December 17 2026, Jesus Calling December 17, Word made flesh, John 1 14, meaning of Christmas, Jesus dwelt among us, Advent reflection"

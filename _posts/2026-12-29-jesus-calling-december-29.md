@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 29, 2026: Remembering What God Did This Year"
+meta_title: "Jesus Calling Dec 29, 2026: Remembering God's Work"
 date: 2026-12-29 07:00:00 +0000
 permalink: /jesus-calling-december-29/
 breadcrumb_title: "December 29"
-description: "A Jesus Calling December 29 companion reflection on looking back with gratitude at the end of the year, with Psalm 77:11."
+description: "A Jesus Calling December 29 reflection on year-end gratitude and remembering God's faithfulness throughout every season, with Psalm 77:11 and daily prayer."
+meta_description: "A Jesus Calling December 29 reflection on year-end gratitude and remembering God's faithfulness throughout every season, with Psalm 77:11 and daily prayer."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 29 Devotional","Remembering God's Works","Psalm 77 11","Year-End Gratitude","God's Faithfulness"]
 keywords: "Jesus Calling December 29 2026, Jesus Calling December 29, year in review devotional, remember God's faithfulness, end of year prayer, Psalm 77 11, Ebenezer stone"

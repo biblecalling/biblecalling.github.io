@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 14, 2026: Handing God the Holiday Stress"
+meta_title: "Jesus Calling Dec 14, 2026: Cast Holiday Anxiety"
 date: 2026-12-14 07:00:00 +0000
 permalink: /jesus-calling-december-14/
 breadcrumb_title: "December 14"
-description: "A Jesus Calling December 14 companion reflection on casting holiday anxiety on God, with 1 Peter 5:7."
+description: "A Jesus Calling Dec 14 reflection on casting holiday pressures, budgeting worries, and expectations onto a loving Father who cares, with 1 Peter 5:7."
+meta_description: "A Jesus Calling Dec 14 reflection on casting holiday pressures, budgeting worries, and expectations onto a loving Father who cares, with 1 Peter 5:7."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 14 Devotional","Holiday Stress","Casting Your Cares","1 Peter 5 7","Daily Devotional"]
 keywords: "Jesus Calling December 14 2026, Jesus Calling December 14, holiday stress, casting your cares, 1 Peter 5 7, Monday devotional, Christmas anxiety"

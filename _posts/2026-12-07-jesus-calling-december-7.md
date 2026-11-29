@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 7, 2026: Trusting God's Perfect Timing"
+meta_title: "Jesus Calling Dec 7, 2026: Trusting God's Timing"
 date: 2026-12-07 07:00:00 +0000
 permalink: /jesus-calling-december-7/
 breadcrumb_title: "December 7"
-description: "A Jesus Calling December 7 companion reflection on trusting God's timing when waiting feels long, with Galatians 4:4."
+description: "Jesus Calling Dec 7 reflection on trusting God's timing when waiting feels long. Anchor your faith in God's perfect calendar with Galatians 4:4."
+meta_description: "Jesus Calling Dec 7 reflection on trusting God's timing when waiting feels long. Anchor your faith in God's perfect calendar with Galatians 4:4."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 7 Devotional","Gods Timing","Waiting on God","Galatians 4 4","Daily Devotional"]
 keywords: "Jesus Calling December 7 2026, Jesus Calling December 7, God's timing, waiting on God, Galatians 4 4, Monday devotional, Advent waiting"
