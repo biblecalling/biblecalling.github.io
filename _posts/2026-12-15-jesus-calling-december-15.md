@@ -76,7 +76,7 @@ If grief feels overwhelming or lasts without easing, speak with a counselor or d
 ## Devotional Navigation & Related Reflections
 
 * **Previous Reflection:** [Jesus Calling December 14: Handing God the Holiday Stress](/jesus-calling-december-14/)
-* **Next Reflection:** *This concludes the first half of the December series. Explore the complete collection on the hub page below.*
+* **Next Reflection:** [Jesus Calling December 16: Hearing God in the Noise](/jesus-calling-december-16/)
 * **Related Reflection:** [Jesus Calling November 26: A Thanksgiving Day Prayer for a Full Table and an Empty Chair](/jesus-calling-november-26/)
 * **Related Reflection:** [Jesus Calling November 2: Comfort for a Grieving Heart](/jesus-calling-november-2/)
 * **Series Hub:** [Explore all December 2026 devotional reflections on the December Hub Page](/jesus-calling-december-2026/)
