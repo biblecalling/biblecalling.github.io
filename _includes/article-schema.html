@@ -1,3 +1,4 @@
+{% assign schema_title = page.meta_title | default: page.title %}
 {% assign schema_desc = page.meta_description | default: page.description | default: page.excerpt | strip_html | strip_newlines | truncate: 160 %}
 <script type="application/ld+json">
 {
@@ -12,7 +13,8 @@
         "name": {{ site.title | jsonify }},
         "url": "{{ site.url }}{{ site.baseurl }}/"
       },
-      "headline": {{ page.title | jsonify }},
+      "headline": {{ schema_title | jsonify }},
+      "name": {{ schema_title | jsonify }},
       "description": {{ schema_desc | jsonify }},
       "url": "{{ site.url }}{{ site.baseurl }}{{ page.url }}",
       "mainEntityOfPage": {

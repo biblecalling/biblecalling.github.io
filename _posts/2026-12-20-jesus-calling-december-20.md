@@ -1,12 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 20, 2026: Love Came Down on the Fourth Sunday of Advent"
-meta_title: "Jesus Calling Dec 20, 2026: Love Came Down in Christ"
+meta_title: "Jesus Calling December 20, 2026: Love Came Down For All"
 date: 2026-12-20 07:00:00 +0000
 permalink: /jesus-calling-december-20/
 breadcrumb_title: "December 20"
-description: "Jesus Calling Dec 20 reflection for the 4th Sunday of Advent on God's initiating love. Rest in Christ's redeeming grace with John 3:16 and 1 John 4:19."
-meta_description: "Jesus Calling Dec 20 reflection for the 4th Sunday of Advent on God's initiating love. Rest in Christ's redeeming grace with John 3:16 and 1 John 4:19."
+description: "Jesus Calling December 20 reflection for the 4th Sunday of Advent on God's initiating love. Rest in Christ's redeeming grace with John 3:16 and 1 John 4:19."
+meta_description: "Jesus Calling December 20 reflection for the 4th Sunday of Advent on God's initiating love. Rest in Christ's redeeming grace with John 3:16 and 1 John 4:19."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 20 Devotional","Fourth Sunday of Advent","Love Came Down","John 3 16","1 John 4 19"]
 keywords: "Jesus Calling December 20 2026, Jesus Calling December 20, fourth Sunday of Advent, God's love, John 3 16, 1 John 4 19, Advent candle of love"

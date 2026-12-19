@@ -158,27 +158,27 @@ You can read a new reflection with Scripture, a short thought and a prayer on ou
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://biblecalling.github.io/devotionals/what-is-a-devotional/#webpage",
-      "url": "https://biblecalling.github.io/devotionals/what-is-a-devotional/",
+      "@id": "https://biblecallingdailydevotional.com/devotionals/what-is-a-devotional/#webpage",
+      "url": "https://biblecallingdailydevotional.com/devotionals/what-is-a-devotional/",
       "name": "What Is a Devotional? Meaning, Types and How to Start",
       "description": "What is a devotional? Learn what a daily devotional means, how it differs from Bible study, the main types, and a simple way to begin.",
       "inLanguage": "en",
       "isPartOf": {
         "@type": "WebSite",
-        "@id": "https://biblecalling.github.io/#website",
+        "@id": "https://biblecallingdailydevotional.com/#website",
         "name": "Bible Calling",
-        "url": "https://biblecalling.github.io/"
+        "url": "https://biblecallingdailydevotional.com/"
       },
       "publisher": {
         "@type": "Organization",
-        "@id": "https://biblecalling.github.io/#organization",
+        "@id": "https://biblecallingdailydevotional.com/#organization",
         "name": "Bible Calling",
-        "url": "https://biblecalling.github.io/"
+        "url": "https://biblecallingdailydevotional.com/"
       }
     },
     {
       "@type": "FAQPage",
-      "@id": "https://biblecalling.github.io/devotionals/what-is-a-devotional/#faq",
+      "@id": "https://biblecallingdailydevotional.com/devotionals/what-is-a-devotional/#faq",
       "mainEntity": [
         {
           "@type": "Question",

@@ -1,12 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 24, 2026: A Christmas Eve Reflection on a Humble Manger"
-meta_title: "Jesus Calling Dec 24, 2026: Christmas Eve Manger"
+meta_title: "Jesus Calling December 24, 2026: Peace At Humble Manger"
 date: 2026-12-24 07:00:00 +0000
 permalink: /jesus-calling-december-24/
 breadcrumb_title: "December 24"
-description: "Jesus Calling Dec 24 Christmas Eve reflection on the humble manger. Welcome Christ into your ordinary moments with Luke 2:6-7, scripture, and peaceful prayer."
-meta_description: "Jesus Calling Dec 24 Christmas Eve reflection on the humble manger. Welcome Christ into your ordinary moments with Luke 2:6-7, scripture, and peaceful prayer."
+description: "Jesus Calling December 24 Christmas Eve reflection on the humble manger. Welcome Christ into your ordinary moments with Luke 2:6-7 and peaceful prayer."
+meta_description: "Jesus Calling December 24 Christmas Eve reflection on the humble manger. Welcome Christ into your ordinary moments with Luke 2:6-7 and peaceful prayer."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 24 Devotional","Christmas Eve","Humble Manger","Luke 2 6 7","Birth of Jesus"]
 keywords: "Jesus Calling December 24 2026, Jesus Calling December 24, Christmas Eve reflection, humble manger, Luke 2 7, nativity reflection, Christ is born"

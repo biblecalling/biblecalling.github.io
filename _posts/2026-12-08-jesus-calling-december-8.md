@@ -1,12 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 8, 2026: Joseph's Quiet Courage"
-meta_title: "Jesus Calling Dec 8, 2026: Joseph's Quiet Courage"
+meta_title: "Jesus Calling December 8, 2026: Faith and Quiet Courage"
 date: 2026-12-08 07:00:00 +0000
 permalink: /jesus-calling-december-8/
 breadcrumb_title: "December 8"
-description: "A Jesus Calling Dec 8 companion reflection on faith in uncertainty. Gain quiet courage to do the right thing from Joseph in Matthew 1:20 and prayer."
-meta_description: "A Jesus Calling Dec 8 companion reflection on faith in uncertainty. Gain quiet courage to do the right thing from Joseph in Matthew 1:20 and prayer."
+description: "A Jesus Calling December 8 companion reflection on faith in uncertainty. Gain quiet courage to do the right thing from Joseph in Matthew 1:20 and prayer."
+meta_description: "A Jesus Calling December 8 companion reflection on faith in uncertainty. Gain quiet courage to do the right thing from Joseph in Matthew 1:20 and prayer."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 8 Devotional","Josephs Faith","Fear Not","Christmas Story Devotional","Daily Devotional"]
 keywords: "Jesus Calling December 8 2026, Jesus Calling December 8, Joseph's faith, fear not, Christmas story devotional, Matthew 1 20, quiet obedience"

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Jesus Calling December 27, 2026: Going Home Glorifying God Like the Shepherds"
-meta_title: "Jesus Calling Dec 27, 2026: Glorifying God Daily"
+meta_title: "Jesus Calling December 27, 2026: Glorify The Lord Today"
 date: 2026-12-27 07:00:00 +0000
 permalink: /jesus-calling-december-27/
 breadcrumb_title: "December 27"

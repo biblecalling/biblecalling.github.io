@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Jesus Calling December 23, 2026: Nothing Is Impossible With God"
-meta_title: "Jesus Calling Dec 23, 2026: Nothing Is Impossible"
+meta_title: "Jesus Calling December 23, 2026: God Makes All Possible"
 date: 2026-12-23 07:00:00 +0000
 permalink: /jesus-calling-december-23/
 breadcrumb_title: "December 23"

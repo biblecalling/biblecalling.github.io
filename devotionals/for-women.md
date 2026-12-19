@@ -203,27 +203,27 @@ For more prayers, see our [prayer guides](/prayer/).
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://biblecalling.github.io/devotionals/for-women/#webpage",
-      "url": "https://biblecalling.github.io/devotionals/for-women/",
+      "@id": "https://biblecallingdailydevotional.com/devotionals/for-women/#webpage",
+      "url": "https://biblecallingdailydevotional.com/devotionals/for-women/",
       "name": "Daily Devotionals for Women: Encouragement for Every Season",
       "description": "Free devotionals for women with Bible references, short reflections and prayers for anxiety, rest, family, work, waiting and hard seasons.",
       "inLanguage": "en",
       "isPartOf": {
         "@type": "WebSite",
-        "@id": "https://biblecalling.github.io/#website",
+        "@id": "https://biblecallingdailydevotional.com/#website",
         "name": "Bible Calling",
-        "url": "https://biblecalling.github.io/"
+        "url": "https://biblecallingdailydevotional.com/"
       },
       "publisher": {
         "@type": "Organization",
-        "@id": "https://biblecalling.github.io/#organization",
+        "@id": "https://biblecallingdailydevotional.com/#organization",
         "name": "Bible Calling",
-        "url": "https://biblecalling.github.io/"
+        "url": "https://biblecallingdailydevotional.com/"
       }
     },
     {
       "@type": "FAQPage",
-      "@id": "https://biblecalling.github.io/devotionals/for-women/#faq",
+      "@id": "https://biblecallingdailydevotional.com/devotionals/for-women/#faq",
       "mainEntity": [
         {
           "@type": "Question",

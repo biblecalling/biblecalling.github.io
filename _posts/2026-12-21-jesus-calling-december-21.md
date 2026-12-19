@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Jesus Calling December 21, 2026: Light in the Longest Night"
-meta_title: "Jesus Calling Dec 21, 2026: Light in Longest Night"
+meta_title: "Jesus Calling December 21, 2026: Light In Longest Night"
 date: 2026-12-21 07:00:00 +0000
 permalink: /jesus-calling-december-21/
 breadcrumb_title: "December 21"

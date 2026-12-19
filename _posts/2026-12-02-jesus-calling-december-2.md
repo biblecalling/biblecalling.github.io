@@ -1,12 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 2, 2026: Emmanuel, God With Us"
-meta_title: "Jesus Calling Dec 2, 2026: Emmanuel, God With Us"
+meta_title: "Jesus Calling December 2, 2026: Emmanuel Is God With Us"
 date: 2026-12-02 07:00:00 +0000
 permalink: /jesus-calling-december-2/
 breadcrumb_title: "December 2"
-description: "A Jesus Calling Dec 2 companion reflection on the name Emmanuel. Discover the comfort of Christ drawing near to you in ordinary days with Matthew 1:23."
-meta_description: "A Jesus Calling Dec 2 companion reflection on the name Emmanuel. Discover the comfort of Christ drawing near to you in ordinary days with Matthew 1:23."
+description: "A Jesus Calling December 2 companion reflection on the name Emmanuel. Discover the comfort of Christ drawing near in ordinary days with Matthew 1:23."
+meta_description: "A Jesus Calling December 2 companion reflection on the name Emmanuel. Discover the comfort of Christ drawing near in ordinary days with Matthew 1:23."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 2 Devotional","Emmanuel Meaning","God With Us","Christmas Bible Verse","Daily Devotional"]
 keywords: "Jesus Calling December 2 2026, Jesus Calling December 2, Emmanuel meaning, God with us, Christmas Bible verse, Matthew 1 23, Advent reflection"

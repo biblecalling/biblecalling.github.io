@@ -1,12 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 12, 2026: God Works Through Small Places"
-meta_title: "Jesus Calling Dec 12, 2026: God Uses Small Places"
+meta_title: "Jesus Calling December 12, 2026: God In The Small Place"
 date: 2026-12-12 07:00:00 +0000
 permalink: /jesus-calling-december-12/
 breadcrumb_title: "December 12"
-description: "A Jesus Calling Dec 12 companion reflection on Bethlehem and how God works through humble people and small beginnings, with Micah 5:2 and quiet prayer."
-meta_description: "A Jesus Calling Dec 12 companion reflection on Bethlehem and how God works through humble people and small beginnings, with Micah 5:2 and quiet prayer."
+description: "A Jesus Calling December 12 companion reflection on Bethlehem and how God works through humble people and small beginnings, with Micah 5:2 and quiet prayer."
+meta_description: "A Jesus Calling December 12 companion reflection on Bethlehem and how God works through humble people and small beginnings, with Micah 5:2 and quiet prayer."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 12 Devotional","Bethlehem Prophecy","Micah 5 2","Humble Beginnings","Daily Devotional"]
 keywords: "Jesus Calling December 12 2026, Jesus Calling December 12, Bethlehem prophecy, Micah 5 2, humble beginnings, Saturday devotional, Christmas hope"

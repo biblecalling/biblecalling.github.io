@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Jesus Calling December 25, 2026: Born This Day, a Savior"
-meta_title: "Jesus Calling Dec 25, 2026: Born This Day a Savior"
+meta_title: "Jesus Calling December 25, 2026: Born This Day A Savior"
 date: 2026-12-25 07:00:00 +0000
 permalink: /jesus-calling-december-25/
 breadcrumb_title: "December 25"

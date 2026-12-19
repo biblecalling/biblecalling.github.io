@@ -1,12 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 28, 2026: What Can I Bring to Jesus?"
-meta_title: "Jesus Calling Dec 28, 2026: What Can I Bring Jesus"
+meta_title: "Jesus Calling December 28, 2026: Worship The King Today"
 date: 2026-12-28 07:00:00 +0000
 permalink: /jesus-calling-december-28/
 breadcrumb_title: "December 28"
-description: "Jesus Calling Dec 28 reflection on worship and offering our best gifts of time and heart to Jesus, inspired by the Magi in Matthew 2:11 and daily prayer."
-meta_description: "Jesus Calling Dec 28 reflection on worship and offering our best gifts of time and heart to Jesus, inspired by the Magi in Matthew 2:11 and daily prayer."
+description: "Jesus Calling December 28 reflection on worship and offering our best gifts of time and heart to Jesus, inspired by the Magi in Matthew 2:11 and daily prayer."
+meta_description: "Jesus Calling December 28 reflection on worship and offering our best gifts of time and heart to Jesus, inspired by the Magi in Matthew 2:11 and daily prayer."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 28 Devotional","Wise Men Gifts","Matthew 2 11","Worshiping Jesus","Offering to Christ"]
 keywords: "Jesus Calling December 28 2026, Jesus Calling December 28, wise men, gifts to Jesus, Matthew 2 11, what can I bring to Jesus, worship from the heart"

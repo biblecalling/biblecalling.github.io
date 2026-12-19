@@ -1,12 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 5, 2026: Peace That Guards Your Heart"
-meta_title: "Jesus Calling Dec 5, 2026: Peace That Guards You"
+meta_title: "Jesus Calling December 5, 2026: Peace That Guards Heart"
 date: 2026-12-05 07:00:00 +0000
 permalink: /jesus-calling-december-5/
 breadcrumb_title: "December 5"
-description: "Jesus Calling Dec 5 reflection on the peace of God guarding your heart and mind against holiday comparison, rush, and worry, with Philippians 4:7."
-meta_description: "Jesus Calling Dec 5 reflection on the peace of God guarding your heart and mind against holiday comparison, rush, and worry, with Philippians 4:7."
+description: "Jesus Calling December 5 reflection on the peace of God guarding your heart and mind against holiday rush and anxiety, with Philippians 4:7 and prayer."
+meta_description: "Jesus Calling December 5 reflection on the peace of God guarding your heart and mind against holiday rush and anxiety, with Philippians 4:7 and prayer."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 5 Devotional","Peace of God","Bible Verse for Peace","Philippians 4 7","Daily Devotional"]
 keywords: "Jesus Calling December 5 2026, Jesus Calling December 5, peace of God, Bible verse for peace, Philippians 4 7, Saturday rest, holiday peace"

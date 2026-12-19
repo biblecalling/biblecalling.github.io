@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Jesus Calling December 29, 2026: Remembering What God Did This Year"
-meta_title: "Jesus Calling Dec 29, 2026: Remembering God's Work"
+meta_title: "Jesus Calling December 29, 2026: Remember God's Wonders"
 date: 2026-12-29 07:00:00 +0000
 permalink: /jesus-calling-december-29/
 breadcrumb_title: "December 29"

@@ -1,12 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 18, 2026: Making Room for Others"
-meta_title: "Jesus Calling Dec 18, 2026: Making Room for Others"
+meta_title: "Jesus Calling December 18, 2026: Making Room For Others"
 date: 2026-12-18 07:00:00 +0000
 permalink: /jesus-calling-december-18/
 breadcrumb_title: "December 18"
-description: "Jesus Calling Dec 18 reflection on biblical hospitality and welcoming strangers. Open your heart and home this Christmas with Hebrews 13:2 and daily prayer."
-meta_description: "Jesus Calling Dec 18 reflection on biblical hospitality and welcoming strangers. Open your heart and home this Christmas with Hebrews 13:2 and daily prayer."
+description: "Jesus Calling December 18 reflection on biblical hospitality and welcoming strangers. Open your heart and home this Christmas with Hebrews 13:2 and prayer."
+meta_description: "Jesus Calling December 18 reflection on biblical hospitality and welcoming strangers. Open your heart and home this Christmas with Hebrews 13:2 and prayer."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 18 Devotional","Making Room for Others","Hebrews 13 2","Christian Hospitality","Christmas Welcome"]
 keywords: "Jesus Calling December 18 2026, Jesus Calling December 18, hospitality Bible verse, welcoming strangers, no room at the inn, Hebrews 13 2, love in action"

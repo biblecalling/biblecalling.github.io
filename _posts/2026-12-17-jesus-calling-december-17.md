@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Jesus Calling December 17, 2026: The Word Who Moved Into Our Neighborhood"
-meta_title: "Jesus Calling Dec 17, 2026: The Word Dwelt Among Us"
+meta_title: "Jesus Calling December 17, 2026: The Word Dwelt With Us"
 date: 2026-12-17 07:00:00 +0000
 permalink: /jesus-calling-december-17/
 breadcrumb_title: "December 17"

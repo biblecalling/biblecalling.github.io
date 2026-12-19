@@ -113,27 +113,27 @@ Many readers use Our Daily Bread to supplement their regular Bible reading, not 
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://biblecalling.github.io/devotionals/our-daily-bread/#webpage",
-      "url": "https://biblecalling.github.io/devotionals/our-daily-bread/",
+      "@id": "https://biblecallingdailydevotional.com/devotionals/our-daily-bread/#webpage",
+      "url": "https://biblecallingdailydevotional.com/devotionals/our-daily-bread/",
       "name": "Our Daily Bread Devotional: What It Is and How to Read It Today",
       "description": "Learn what the Our Daily Bread devotional is, what a daily reading includes, where to read it, and how to get more from it. Plus a free daily reading here.",
       "inLanguage": "en",
       "isPartOf": {
         "@type": "WebSite",
-        "@id": "https://biblecalling.github.io/#website",
+        "@id": "https://biblecallingdailydevotional.com/#website",
         "name": "Bible Calling",
-        "url": "https://biblecalling.github.io/"
+        "url": "https://biblecallingdailydevotional.com/"
       },
       "publisher": {
         "@type": "Organization",
-        "@id": "https://biblecalling.github.io/#organization",
+        "@id": "https://biblecallingdailydevotional.com/#organization",
         "name": "Bible Calling",
-        "url": "https://biblecalling.github.io/"
+        "url": "https://biblecallingdailydevotional.com/"
       }
     },
     {
       "@type": "FAQPage",
-      "@id": "https://biblecalling.github.io/devotionals/our-daily-bread/#faq",
+      "@id": "https://biblecallingdailydevotional.com/devotionals/our-daily-bread/#faq",
       "mainEntity": [
         {
           "@type": "Question",

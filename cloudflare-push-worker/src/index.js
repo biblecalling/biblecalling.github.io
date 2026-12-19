@@ -8,7 +8,7 @@ import { sendWebPushNotification } from './webpush.js';
 // CORS Helper
 function handleCors(request, env) {
   const origin = request.headers.get('Origin') || '';
-  const allowedOrigin = env.ALLOWED_ORIGIN || 'https://biblecalling.github.io';
+  const allowedOrigin = env.ALLOWED_ORIGIN || 'https://biblecallingdailydevotional.com';
   const isAllowed = origin === allowedOrigin || origin.startsWith('http://localhost:');
 
   const headers = {
@@ -398,10 +398,10 @@ export default {
         const testPayload = {
           title: 'Jesus Calling Daily Devotional',
           body: 'Test Notification: "Trust in the Lord with all your heart." Start your morning in God\'s peace.',
-          icon: 'https://biblecalling.github.io/assets/images/favicon-96x96.png',
-          badge: 'https://biblecalling.github.io/assets/images/favicon-48x48.png',
+          icon: 'https://biblecallingdailydevotional.com/assets/images/favicon-96x96.png',
+          badge: 'https://biblecallingdailydevotional.com/assets/images/favicon-48x48.png',
           data: {
-            url: 'https://biblecalling.github.io/',
+            url: 'https://biblecallingdailydevotional.com/',
             date: new Date().toISOString().split('T')[0],
             subscriptionHash: sub.id.substring(0, 12),
             trackingEndpoint: `${url.origin}/api/track-click`
@@ -413,7 +413,7 @@ export default {
           payload: testPayload,
           vapidPublicKey: env.VAPID_PUBLIC_KEY,
           vapidPrivateKey: env.VAPID_PRIVATE_KEY,
-          vapidSubject: env.VAPID_SUBJECT || 'https://biblecalling.github.io/contact/'
+          vapidSubject: env.VAPID_SUBJECT || 'https://biblecallingdailydevotional.com/contact/'
         });
 
         return json({
@@ -443,7 +443,7 @@ export default {
     const now = new Date();
 
     // 2. Fetch published devotional feed from Jekyll site
-    const feedUrl = env.DEVOTIONAL_FEED_URL || 'https://biblecalling.github.io/daily-devotional.json';
+    const feedUrl = env.DEVOTIONAL_FEED_URL || 'https://biblecallingdailydevotional.com/daily-devotional.json';
     let devotionals = [];
     try {
       const feedRes = await fetch(feedUrl);
@@ -493,8 +493,8 @@ export default {
       const payload = {
         title: 'Jesus Calling Daily Devotional',
         body: `${todaysDevotional.title}\n${todaysDevotional.excerpt}`,
-        icon: 'https://biblecalling.github.io/assets/images/favicon-96x96.png',
-        badge: 'https://biblecalling.github.io/assets/images/favicon-48x48.png',
+        icon: 'https://biblecallingdailydevotional.com/assets/images/favicon-96x96.png',
+        badge: 'https://biblecallingdailydevotional.com/assets/images/favicon-48x48.png',
         data: {
           url: todaysDevotional.url,
           date: localDate,
@@ -509,7 +509,7 @@ export default {
           payload,
           vapidPublicKey: env.VAPID_PUBLIC_KEY,
           vapidPrivateKey: env.VAPID_PRIVATE_KEY,
-          vapidSubject: env.VAPID_SUBJECT || 'https://biblecalling.github.io/contact/'
+          vapidSubject: env.VAPID_SUBJECT || 'https://biblecallingdailydevotional.com/contact/'
         });
 
         // Check if subscription has expired on push service (404 Not Found or 410 Gone)

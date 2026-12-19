@@ -1,6 +1,6 @@
 # Bible Calling
 
-A production-ready, high-performance Christian editorial blog website built with Jekyll, HTML5, CSS3, and Vanilla JavaScript, designed specifically for deployment on **GitHub Pages** at [https://biblecalling.github.io/](https://biblecalling.github.io/).
+A production-ready, high-performance Christian editorial blog website built with Jekyll, HTML5, CSS3, and Vanilla JavaScript, designed specifically for deployment on **GitHub Pages** at [https://biblecallingdailydevotional.com/](https://biblecallingdailydevotional.com/).
 
 ---
 
@@ -127,4 +127,4 @@ Adding an article requires **only creating a Markdown file in `_posts/`**. Jekyl
    - Source: **Deploy from a branch**
    - Branch: `main` (or `master`), Folder: `/ (root)`
 4. Click **Save**.
-5. Your website will be live at `https://biblecalling.github.io/`.
+5. Your website will be live at `https://biblecallingdailydevotional.com/`.

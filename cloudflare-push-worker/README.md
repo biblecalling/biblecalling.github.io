@@ -1,6 +1,6 @@
 # Jesus Calling &mdash; Cloudflare Worker Web Push Backend
 
-Custom, lightweight, privacy-focused Web Push notification system for [https://biblecalling.github.io/](https://biblecalling.github.io/).
+Custom, lightweight, privacy-focused Web Push notification system for [https://biblecallingdailydevotional.com/](https://biblecallingdailydevotional.com/).
 
 ---
 
@@ -102,7 +102,7 @@ Commit and push the updated `push-config.js` to GitHub Pages.
    Using native `Intl.DateTimeFormat(..., { timeZone: tz, hour: 'numeric' })`, the Worker checks which subscriber timezones have reached 8:00 AM local time.
    Because standard IANA timezone identifiers (e.g., `America/New_York`, `Europe/London`, `Asia/Kolkata`) are evaluated dynamically against UTC, **Daylight Saving Time (DST) shifts are automatically handled** with zero manual adjustments.
 3. **Local Date Matching:**
-   The Worker fetches `https://biblecalling.github.io/daily-devotional.json` to get the published devotional for that subscriber's local date (`YYYY-MM-DD`). If no devotional exists for that date, it safely skips sending.
+   The Worker fetches `https://biblecallingdailydevotional.com/daily-devotional.json` to get the published devotional for that subscriber's local date (`YYYY-MM-DD`). If no devotional exists for that date, it safely skips sending.
 4. **Strict Duplicate Prevention:**
    The `notification_logs` table has a `UNIQUE(subscription_id, devotional_date)` constraint. Each subscriber can receive **at most one** notification per devotional date.
 

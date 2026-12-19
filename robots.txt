@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /search.json
 
-Sitemap: https://biblecalling.github.io/sitemap.xml
+Sitemap: https://biblecallingdailydevotional.com/sitemap.xml

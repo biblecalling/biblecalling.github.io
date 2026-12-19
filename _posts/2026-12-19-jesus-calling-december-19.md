@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Jesus Calling December 19, 2026: Living Peaceably as Much as It Depends on You"
-meta_title: "Jesus Calling Dec 19, 2026: Living Peaceably Today"
+meta_title: "Jesus Calling December 19, 2026: Live At Peace With All"
 date: 2026-12-19 07:00:00 +0000
 permalink: /jesus-calling-december-19/
 breadcrumb_title: "December 19"

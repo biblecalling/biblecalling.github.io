@@ -1,12 +1,12 @@
 ---
 layout: post
 title: "Jesus Calling December 1, 2026: Slowing Down in a Rushed Season"
-meta_title: "Jesus Calling Dec 1, 2026: Slowing Down This Season"
+meta_title: "Jesus Calling December 1, 2026: Be Still and Rest Today"
 date: 2026-12-01 07:00:00 +0000
 permalink: /jesus-calling-december-1/
 breadcrumb_title: "December 1"
-description: "Jesus Calling Dec 1 companion reflection on holiday stillness and calming your racing mind. Settle your heart before God with Psalm 46:10 and daily prayer."
-meta_description: "Jesus Calling Dec 1 companion reflection on holiday stillness and calming your racing mind. Settle your heart before God with Psalm 46:10 and daily prayer."
+description: "A Jesus Calling December 1 reflection on holiday stillness and calming your racing mind. Settle your heart before God with Psalm 46:10 and daily prayer."
+meta_description: "A Jesus Calling December 1 reflection on holiday stillness and calming your racing mind. Settle your heart before God with Psalm 46:10 and daily prayer."
 categories: ["Jesus Calling", "Daily Devotional"]
 tags: ["Jesus Calling","December 1 Devotional","December Devotional","Be Still and Know","Advent Devotional","Daily Devotional"]
 keywords: "Jesus Calling December 1 2026, Jesus Calling December 1, December devotional, Be still and know, Advent devotional, Psalm 46 10, daily devotional"
