@@ -13,9 +13,7 @@ keywords: "Jesus Calling December 27 2026, Jesus Calling December 27, shepherds 
 author: "Jesus Calling Editorial Team"
 ---
 
-<div class="devotional-disclosure alert alert-info" style="margin: 1.25rem 0 1.75rem; padding: 1rem 1.25rem; border-left: 4px solid #3b82f6; background-color: #eff6ff; color: #1e3a8a; border-radius: 6px; font-size: 0.95rem; line-height: 1.5;">
-  <strong>Companion Reflection Notice:</strong> This is an independently written companion reflection. It is not the original text of, or a summary of, <em>Jesus Calling</em> by Sarah Young. Please consult your own copy of the book for its original entry. The Bible is the source of the Scripture passages quoted here.
-</div>
+{% include reflection-callout.html %}
 
 <h2>Quick Answer</h2>
 <p class="lead">
