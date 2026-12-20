@@ -20,52 +20,128 @@ hide_lead: true
 <!-- TODO(author): add byline, e.g. "Written by [name or Bible Calling team]". Link to /about/. -->
 <p class="devotional-meta-date"><em>Last updated: {{ site.time | date: "%B %Y" }}.</em></p>
 
-<h2 id="today-heading">Today's Devotional &mdash; October 23, 2026</h2>
-
-{% assign today_post = site.posts | where: "url", "/jesus-calling-october-23/" | first %}
-{% if today_post == nil %}
-  {% for p in site.posts %}
-    {% if p.url contains "october-23" or p.path contains "2026-10-23" %}
-      {% assign today_post = p %}
-      {% break %}
-    {% endif %}
-  {% endfor %}
-{% endif %}
-{% if today_post == nil %}
-  {% assign non_future_posts = site.posts | where_exp: "p", "p.date <= site.time" %}
-  {% for p in non_future_posts %}
-    {% if p.categories contains "Jesus Calling" or p.categories contains "jesus-calling" %}
-      {% assign today_post = p %}
-      {% break %}
-    {% endif %}
-  {% endfor %}
-{% endif %}
+{% assign today_post = site.posts.first %}
+<h2 id="today-heading">Today's Devotional &mdash; {{ today_post.date | date: "%B %-d, %Y" }}</h2>
 
 <section class="today-devotional-section" aria-labelledby="today-heading">
   <article class="today-devotional-card">
-    <span class="today-devotional-badge">Today's Devotional &bull; October 23, 2026</span>
+    <span class="today-devotional-badge">TODAY'S DEVOTIONAL &bull; {{ today_post.date | date: "%B %-d, %Y" | upcase }}</span>
     <h3 class="today-devotional-title">
-      <a href="{{ today_post.url | default: '/jesus-calling-october-23/' | relative_url }}">
-        {% if today_post %}{{ today_post.title }}{% else %}Jesus Calling October 23: 2026 Reflection, Scripture &amp; Prayer{% endif %}
-      </a>
+      <a href="{{ today_post.url | relative_url }}">{{ today_post.title }}</a>
     </h3>
     <p class="today-devotional-excerpt">
-      {% if today_post.description %}
-        {{ today_post.description }}
-      {% elsif today_post.content %}
-        {{ today_post.content | strip_html | truncatewords: 30 }}
-      {% else %}
-        Daily reflection for Jesus Calling October 23, 2026. Explore John 15, living in union with the true Vine, and experiencing the shared, abiding joy of Christ.
-      {% endif %}
+      {{ today_post.meta_description | default: today_post.description | default: today_post.excerpt | strip_html | strip_newlines }}
     </p>
     <div class="today-devotional-actions">
-      <a href="{{ today_post.url | default: '/jesus-calling-october-23/' | relative_url }}" class="btn btn-primary today-devotional-btn">
+      <a href="{{ today_post.url | relative_url }}" class="btn btn-primary today-devotional-btn">
         <span>Read Today's Devotional</span>
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
       </a>
     </div>
   </article>
 </section>
+
+<script type="application/json" id="devotionals-data">
+[
+  {% for p in site.posts %}
+  {
+    "date": "{{ p.date | date: '%Y-%m-%d' }}",
+    "ym": "{{ p.date | date: '%Y-%m' }}",
+    "monthName": "{{ p.date | date: '%B' | downcase }}",
+    "year": "{{ p.date | date: '%Y' }}",
+    "title": {{ p.title | jsonify }},
+    "description": {{ p.meta_description | default: p.description | default: p.excerpt | strip_html | strip_newlines | jsonify }},
+    "url": {{ p.url | relative_url | jsonify }}
+  }{% unless forloop.last %},{% endunless %}
+  {% endfor %}
+]
+</script>
+
+<script>
+(function () {
+  var dataEl = document.getElementById('devotionals-data');
+  if (!dataEl) return;
+  var posts;
+  try {
+    posts = JSON.parse(dataEl.textContent);
+  } catch (e) {
+    return;
+  }
+  if (!posts || !posts.length) return;
+
+  function getNYDateParts(now) {
+    var displayDate = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/New_York',
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric'
+    }).format(now);
+
+    var parts = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/New_York',
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit'
+    }).formatToParts(now);
+
+    var y = '', m = '', d = '';
+    for (var i = 0; i < parts.length; i++) {
+      if (parts[i].type === 'year') y = parts[i].value;
+      if (parts[i].type === 'month') m = parts[i].value;
+      if (parts[i].type === 'day') d = parts[i].value;
+    }
+    var monthLong = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/New_York',
+      month: 'long'
+    }).format(now).toLowerCase();
+
+    return {
+      iso: y + '-' + m + '-' + d,
+      ym: y + '-' + m,
+      year: y,
+      monthLong: monthLong,
+      displayDate: displayDate
+    };
+  }
+
+  function findDevotionalForNY(ny) {
+    // 1. Exact date match
+    for (var i = 0; i < posts.length; i++) {
+      if (posts[i].date === ny.iso) return posts[i];
+    }
+    // 2. Nearest previous published devotional in the same YYYY-MM
+    for (var j = 0; j < posts.length; j++) {
+      if (posts[j].ym === ny.ym && posts[j].date <= ny.iso) {
+        return posts[j];
+      }
+    }
+    // 3. Fallback to that month's Hub page
+    return {
+      title: 'Jesus Calling ' + ny.monthLong.charAt(0).toUpperCase() + ny.monthLong.slice(1) + ' ' + ny.year + ' Reflections',
+      description: 'Browse all daily companion reflections, Scripture anchors, and prayers for ' + ny.monthLong.charAt(0).toUpperCase() + ny.monthLong.slice(1) + ' ' + ny.year + '.',
+      url: '/jesus-calling-' + ny.monthLong + '-' + ny.year + '/'
+    };
+  }
+
+  var ny = getNYDateParts(new Date());
+  var target = findDevotionalForNY(ny);
+
+  var headingEl = document.getElementById('today-heading');
+  var badgeEl = document.querySelector('.today-devotional-badge');
+  var titleLinkEl = document.querySelector('.today-devotional-title a');
+  var excerptEl = document.querySelector('.today-devotional-excerpt');
+  var btnEl = document.querySelector('.today-devotional-btn');
+
+  if (headingEl) headingEl.innerHTML = "Today's Devotional &mdash; " + ny.displayDate;
+  if (badgeEl) badgeEl.innerHTML = "TODAY'S DEVOTIONAL &bull; " + ny.displayDate.toUpperCase();
+  if (titleLinkEl) {
+    titleLinkEl.textContent = target.title;
+    titleLinkEl.setAttribute('href', target.url);
+  }
+  if (excerptEl) excerptEl.textContent = target.description;
+  if (btnEl) btnEl.setAttribute('href', target.url);
+})();
+</script>
 
 <p>
   New reflections are added every day, each with a Bible verse, a short thought and a prayer. You can also browse our monthly collections: explore the <a href="{{ site.baseurl }}/jesus-calling-december-2026/">December 2026 devotional guide</a>, the <a href="{{ site.baseurl }}/jesus-calling-november-2026/">November 2026 devotional guide</a>, or the <a href="{{ site.baseurl }}/jesus-calling-october-2026/">October 2026 devotional guide</a>.
