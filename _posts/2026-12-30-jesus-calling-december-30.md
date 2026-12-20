@@ -95,7 +95,6 @@ author: "Jesus Calling Editorial Team"
 <ul style="line-height: 1.8;">
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-29/">Jesus Calling December 29: Remembering What God Did This Year</a></li>
   <li><strong>Next Reflection:</strong> <em>This concludes the December 2026 devotional journey. May God richly bless you as you step into the new year with trust and joy.</em></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-30/">Jesus Calling November 30: Mercies That Arrive Before You Wake</a></li>
   <li><strong>Related Reflection:</strong> <a href="/jesus-calling-december-1/">Jesus Calling December 1: Slowing Down in a Rushed Season</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>

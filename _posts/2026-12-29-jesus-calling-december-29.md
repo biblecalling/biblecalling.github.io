@@ -87,8 +87,6 @@ author: "Jesus Calling Editorial Team"
 <ul style="line-height: 1.8;">
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-28/">Jesus Calling December 28: What Can I Bring to Jesus?</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-30/">Jesus Calling December 30: Stepping Into the New Year With God</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-20/">Jesus Calling November 20: Counting the Small Mercies</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-25/">Jesus Calling November 25: Preparing a Thankful Heart</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>
 

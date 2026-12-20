@@ -85,8 +85,6 @@ author: "Jesus Calling Editorial Team"
 <ul style="line-height: 1.8;">
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-13/">Jesus Calling December 13: Joy on the Third Sunday of Advent</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-15/">Jesus Calling December 15: Hope for Those Who Grieve at Christmas</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-18/">Jesus Calling November 18: When You Are Running on Empty</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-16/">Jesus Calling November 16: Beginning the Week by Listening First</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>
 

@@ -87,7 +87,6 @@ author: "Jesus Calling Editorial Team"
 <ul style="line-height: 1.8;">
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-21/">Jesus Calling December 21: Light in the Longest Night</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-23/">Jesus Calling December 23: Nothing Is Impossible With God</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-20/">Jesus Calling November 20: Counting the Small Mercies</a></li>
   <li><strong>Related Reflection:</strong> <a href="/jesus-calling-december-11/">Jesus Calling December 11: A Simpler Christmas List</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>

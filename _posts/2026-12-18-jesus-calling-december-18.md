@@ -88,7 +88,6 @@ author: "Jesus Calling Editorial Team"
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-17/">Jesus Calling December 17: The Word Who Moved Into Our Neighborhood</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-19/">Jesus Calling December 19: Living Peaceably as Much as It Depends on You</a></li>
   <li><strong>Related Reflection:</strong> <a href="/jesus-calling-december-7/">Jesus Calling December 7: The Blessing of Giving</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-25/">Jesus Calling November 25: Preparing a Thankful Heart</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>
 

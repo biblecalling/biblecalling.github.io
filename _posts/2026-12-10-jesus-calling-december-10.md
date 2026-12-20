@@ -85,8 +85,6 @@ author: "Jesus Calling Editorial Team"
 <ul style="line-height: 1.8;">
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-9/">Jesus Calling December 9: The Joy of Cheerful Giving</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-11/">Jesus Calling December 11: Kindness at the Family Table</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-26/">Jesus Calling November 26: A Thanksgiving Day Prayer for a Full Table and an Empty Chair</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-18/">Jesus Calling November 18: When You Are Running on Empty</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>
 

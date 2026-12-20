@@ -85,8 +85,6 @@ author: "Jesus Calling Editorial Team"
 <ul style="line-height: 1.8;">
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-6/">Jesus Calling December 6: The Prince of Peace and the Second Sunday of Advent</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-8/">Jesus Calling December 8: Joseph's Quiet Courage</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-23/">Jesus Calling November 23: Waiting Without Wasting the Wait</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-13/">Jesus Calling November 13: Not Luck, But a Father Who Holds Your Times</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>
 

@@ -101,7 +101,6 @@ No. Many countries, as well as select regions within the United States (such as 
 ## Related Jesus Calling Reflections
 
 <ul>
-  <li><strong>Previous Reflection:</strong> <a href="{{ site.baseurl }}/jesus-calling-october-31/">Jesus Calling October 31: Walking in the Light, Not in Fear</a></li>
   <li><strong>Next Reflection:</strong> <a href="{{ site.baseurl }}/jesus-calling-november-2/">Jesus Calling November 2: Comfort for a Grieving Heart</a></li>
   <li><strong>Complete November Guide:</strong> <a href="{{ site.baseurl }}/jesus-calling-november-2026/">Explore the Jesus Calling November 2026 Hub</a></li>
   <li><a href="{{ site.baseurl }}/jesus-calling-november-6/">Jesus Calling November 6: Rest for the Weary Friday</a></li>

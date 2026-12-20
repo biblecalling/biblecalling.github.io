@@ -95,7 +95,6 @@ author: "Jesus Calling Editorial Team"
 <ul style="line-height: 1.8;">
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-19/">Jesus Calling December 19: Living Peaceably as Much as It Depends on You</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-21/">Jesus Calling December 21: Light in the Longest Night</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-29/">Jesus Calling November 29: The First Sunday of Advent and a Hope That Waits</a></li>
   <li><strong>Related Reflection:</strong> <a href="/jesus-calling-december-13/">Jesus Calling December 13: Joy That Doesn't Depend on Circumstances</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>

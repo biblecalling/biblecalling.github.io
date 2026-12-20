@@ -85,8 +85,6 @@ author: "Jesus Calling Editorial Team"
 <ul style="line-height: 1.8;">
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-8/">Jesus Calling December 8: Joseph's Quiet Courage</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-10/">Jesus Calling December 10: Comfort for a Hard Season</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-20/">Jesus Calling November 20: Counting the Small Mercies</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-27/">Jesus Calling November 27: Contentment in a Season of Sales</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>
 

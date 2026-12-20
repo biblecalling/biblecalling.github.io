@@ -85,8 +85,6 @@ author: "Jesus Calling Editorial Team"
 <ul style="line-height: 1.8;">
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-4/">Jesus Calling December 4: Saying Yes Like Mary</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-6/">Jesus Calling December 6: The Prince of Peace and the Second Sunday of Advent</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-17/">Jesus Calling November 17: Peace That Doesn't Depend on a Quiet Day</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-21/">Jesus Calling November 21: Permission to Rest on a Saturday</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>
 

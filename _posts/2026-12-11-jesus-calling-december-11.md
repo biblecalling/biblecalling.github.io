@@ -85,8 +85,6 @@ author: "Jesus Calling Editorial Team"
 <ul style="line-height: 1.8;">
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-10/">Jesus Calling December 10: Comfort for a Hard Season</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-12/">Jesus Calling December 12: God Works Through Small Places</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-14/">Jesus Calling November 14: Setting Down What Someone Else Did</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-15/">Jesus Calling November 15: Gathering Together on a Sunday</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>
 

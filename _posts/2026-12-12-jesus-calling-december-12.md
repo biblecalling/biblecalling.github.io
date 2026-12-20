@@ -85,8 +85,6 @@ author: "Jesus Calling Editorial Team"
 <ul style="line-height: 1.8;">
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-11/">Jesus Calling December 11: Kindness at the Family Table</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-13/">Jesus Calling December 13: Joy on the Third Sunday of Advent</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-22/">Jesus Calling November 22: Jesus Is Lord Over This Whole Week</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-28/">Jesus Calling November 28: Enough Light for the Next Step</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>
 

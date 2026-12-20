@@ -85,8 +85,6 @@ author: "Jesus Calling Editorial Team"
 <ul style="line-height: 1.8;">
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-3/">Jesus Calling December 3: Preparing the Way in Your Heart</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-5/">Jesus Calling December 5: Peace That Guards Your Heart</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-28/">Jesus Calling November 28: Enough Light for the Next Step</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-14/">Jesus Calling November 14: Setting Down What Someone Else Did</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>
 

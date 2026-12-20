@@ -85,8 +85,6 @@ author: "Jesus Calling Editorial Team"
 <ul style="line-height: 1.8;">
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-5/">Jesus Calling December 5: Peace That Guards Your Heart</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-7/">Jesus Calling December 7: Trusting God's Perfect Timing</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-29/">Jesus Calling November 29: The First Sunday of Advent and a Hope That Waits</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-15/">Jesus Calling November 15: Gathering Together on a Sunday</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>
 

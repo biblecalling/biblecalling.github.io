@@ -85,8 +85,6 @@ author: "Jesus Calling Editorial Team"
 <ul style="line-height: 1.8;">
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-7/">Jesus Calling December 7: Trusting God's Perfect Timing</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-9/">Jesus Calling December 9: The Joy of Cheerful Giving</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-24/">Jesus Calling November 24: Asking God for Wisdom You Don't Have</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-19/">Jesus Calling November 19: Learning to Recognize the Shepherd's Voice</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>
 

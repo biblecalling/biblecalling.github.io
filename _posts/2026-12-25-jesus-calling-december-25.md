@@ -96,7 +96,6 @@ author: "Jesus Calling Editorial Team"
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-24/">Jesus Calling December 24: A Christmas Eve Reflection on a Humble Manger</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-26/">Jesus Calling December 26: Treasuring and Pondering After Christmas</a></li>
   <li><strong>Related Reflection:</strong> <a href="/jesus-calling-december-20/">Jesus Calling December 20: Love Came Down on the Fourth Sunday of Advent</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-26/">Jesus Calling November 26: A Thanksgiving Day Prayer for a Full Table and an Empty Chair</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>
 

@@ -83,10 +83,7 @@ author: "Jesus Calling Editorial Team"
 
 <h2>Devotional Navigation &amp; Related Reflections</h2>
 <ul style="line-height: 1.8;">
-  <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-november-30/">Jesus Calling November 30: Mercies That Arrive Before You Wake</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-2/">Jesus Calling December 2: Emmanuel, God With Us</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-1/">Jesus Calling November 1: The Gift of an Unhurried Hour</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-21/">Jesus Calling November 21: Permission to Rest on a Saturday</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>
 

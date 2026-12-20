@@ -87,7 +87,6 @@ author: "Jesus Calling Editorial Team"
 <ul style="line-height: 1.8;">
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-22/">Jesus Calling December 22: A Song of Praise Before the Answers Come</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-24/">Jesus Calling December 24: A Christmas Eve Reflection on a Humble Manger</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-24/">Jesus Calling November 24: Asking God for Wisdom You Don't Have</a></li>
   <li><strong>Related Reflection:</strong> <a href="/jesus-calling-december-4/">Jesus Calling December 4: When Plans Change</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>

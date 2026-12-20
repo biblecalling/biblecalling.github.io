@@ -278,25 +278,26 @@ layout: default
       </script>
     {% endif %}
 
-    <!-- Related Devotionals -->
+    <!-- Same-Month Filter & Related Devotionals -->
+    {% include same-month-posts.html %}
     {% include related-posts.html %}
 
     <!-- Previous / Next Navigation -->
     <nav class="post-prev-next-nav" aria-label="Adjacent Articles">
       <div class="prev-next-grid">
-        {% if page.previous.url %}
-          <a href="{{ page.previous.url | relative_url }}" class="prev-next-card prev-card" rel="prev">
+        {% if current_prev_post.url %}
+          <a href="{{ current_prev_post.url | relative_url }}" class="prev-next-card prev-card" rel="prev">
             <span class="prev-next-label">&larr; Previous Devotional</span>
-            <span class="prev-next-title">{{ page.previous.title | truncate: 55 }}</span>
+            <span class="prev-next-title">{{ current_prev_post.title | truncate: 55 }}</span>
           </a>
         {% else %}
           <div class="prev-next-empty"></div>
         {% endif %}
 
-        {% if page.next.url %}
-          <a href="{{ page.next.url | relative_url }}" class="prev-next-card next-card" rel="next">
+        {% if current_next_post.url %}
+          <a href="{{ current_next_post.url | relative_url }}" class="prev-next-card next-card" rel="next">
             <span class="prev-next-label">Next Devotional &rarr;</span>
-            <span class="prev-next-title">{{ page.next.title | truncate: 55 }}</span>
+            <span class="prev-next-title">{{ current_next_post.title | truncate: 55 }}</span>
           </a>
         {% endif %}
       </div>

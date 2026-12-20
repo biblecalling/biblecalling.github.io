@@ -1,8 +1,9 @@
+{% unless same_month_posts %}{% include same-month-posts.html %}{% endunless %}
 {% assign related_posts = "" | split: "" %}
 {% assign max_related = 3 %}
 
 <!-- 1. Find posts matching specific thematic tags (excluding generic bulk tags) -->
-{% for post in site.posts %}
+{% for post in same_month_posts %}
   {% if post.url != page.url %}
     {% assign has_theme_match = false %}
     {% for tag in post.tags %}
@@ -22,7 +23,7 @@
 
 <!-- 2. If needed, find posts matching any shared category -->
 {% if related_posts.size < max_related %}
-  {% for post in site.posts %}
+  {% for post in same_month_posts %}
     {% if post.url != page.url %}
       {% unless related_posts contains post %}
         {% assign has_shared_cat = false %}
@@ -43,7 +44,7 @@
 
 <!-- 3. Fallback to latest posts if still under max_related -->
 {% if related_posts.size < max_related %}
-  {% for post in site.posts %}
+  {% for post in same_month_posts %}
     {% if post.url != page.url %}
       {% unless related_posts contains post %}
         {% assign related_posts = related_posts | push: post %}

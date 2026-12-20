@@ -93,8 +93,6 @@ author: "Jesus Calling Editorial Team"
 <ul style="line-height: 1.8;">
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-12/">Jesus Calling December 12: God Works Through Small Places</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-14/">Jesus Calling December 14: Handing God the Holiday Stress</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-29/">Jesus Calling November 29: The First Sunday of Advent and a Hope That Waits</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-6/">Jesus Calling November 6: Joy in the Middle of Ordinary Days</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>
 

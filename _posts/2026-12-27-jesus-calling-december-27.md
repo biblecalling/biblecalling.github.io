@@ -87,7 +87,6 @@ author: "Jesus Calling Editorial Team"
 <ul style="line-height: 1.8;">
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-26/">Jesus Calling December 26: Treasuring and Pondering After Christmas</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-28/">Jesus Calling December 28: What Can I Bring to Jesus?</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-22/">Jesus Calling November 22: Jesus Is Lord Over This Whole Week</a></li>
   <li><strong>Related Reflection:</strong> <a href="/jesus-calling-december-6/">Jesus Calling December 6: The Quiet Gift of Presence</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>

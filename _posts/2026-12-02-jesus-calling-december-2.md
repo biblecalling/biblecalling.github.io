@@ -85,8 +85,6 @@ author: "Jesus Calling Editorial Team"
 <ul style="line-height: 1.8;">
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-1/">Jesus Calling December 1: Slowing Down in a Rushed Season</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-3/">Jesus Calling December 3: Preparing the Way in Your Heart</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-17/">Jesus Calling November 17: Peace That Doesn't Depend on a Quiet Day</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-november-27/">Jesus Calling November 27: Contentment in a Season of Sales</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>
 

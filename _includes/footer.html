@@ -38,7 +38,8 @@
 
       <!-- Blog Cards Grid (Dynamically populated from site.posts) -->
       <div class="footer-blog-grid">
-        {% assign footer_posts = site.posts | slice: 0, 3 %}
+        {% if page.layout == "post" %}{% unless same_month_posts %}{% include same-month-posts.html %}{% endunless %}{% assign footer_source_posts = same_month_posts %}{% else %}{% assign footer_source_posts = site.posts %}{% endif %}
+        {% assign footer_posts = footer_source_posts | slice: 0, 3 %}
         {% for post in footer_posts %}
           {% assign post_words = post.content | number_of_words %}
           {% assign read_time = post_words | divided_by: 200 | at_least: 1 %}
@@ -115,7 +116,8 @@
       <div class="footer-col footer-col-recent-blogs">
         <h3 class="footer-heading">Recent Blogs</h3>
         <ul class="footer-links">
-          {% for p in site.posts limit: 5 %}
+          {% if page.layout == "post" %}{% unless same_month_posts %}{% include same-month-posts.html %}{% endunless %}{% assign footer_source_posts = same_month_posts %}{% else %}{% assign footer_source_posts = site.posts %}{% endif %}
+          {% for p in footer_source_posts limit: 5 %}
             <li>
               <a href="{{ p.url | relative_url }}" title="{{ p.title | escape }}" class="footer-recent-post-link">
                 <span class="footer-post-link-title">{{ p.title | truncate: 32 }}</span>

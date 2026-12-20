@@ -1,0 +1,55 @@
+{% comment %}
+  Reusable site-wide month/year filter for dated devotional posts.
+  Extracts (year, month) from page.date (with slug fallback) and populates:
+    - same_month_posts: array of posts in the exact same YYYY-MM (newest-first, matching site.posts)
+    - current_prev_post: chronologically previous post in the same month/year (or nil)
+    - current_next_post: chronologically next post in the same month/year (or nil)
+{% endcomment %}
+{% assign current_ym = "" %}
+{% if page.date %}
+  {% assign current_ym = page.date | date: "%Y-%m" %}
+{% else %}
+  {% assign url_lower = page.url | downcase %}
+  {% assign slug_year = "2026" %}
+  {% if url_lower contains "january" %}{% assign current_ym = slug_year | append: "-01" %}
+  {% elsif url_lower contains "february" %}{% assign current_ym = slug_year | append: "-02" %}
+  {% elsif url_lower contains "march" %}{% assign current_ym = slug_year | append: "-03" %}
+  {% elsif url_lower contains "april" %}{% assign current_ym = slug_year | append: "-04" %}
+  {% elsif url_lower contains "may" %}{% assign current_ym = slug_year | append: "-05" %}
+  {% elsif url_lower contains "june" %}{% assign current_ym = slug_year | append: "-06" %}
+  {% elsif url_lower contains "july" %}{% assign current_ym = slug_year | append: "-07" %}
+  {% elsif url_lower contains "august" %}{% assign current_ym = slug_year | append: "-08" %}
+  {% elsif url_lower contains "september" %}{% assign current_ym = slug_year | append: "-09" %}
+  {% elsif url_lower contains "october" %}{% assign current_ym = slug_year | append: "-10" %}
+  {% elsif url_lower contains "november" %}{% assign current_ym = slug_year | append: "-11" %}
+  {% elsif url_lower contains "december" %}{% assign current_ym = slug_year | append: "-12" %}
+  {% endif %}
+{% endif %}
+
+{% assign same_month_posts = "" | split: "" %}
+{% if current_ym != "" %}
+  {% for p in site.posts %}
+    {% assign p_ym = p.date | date: "%Y-%m" %}
+    {% if p_ym == current_ym %}
+      {% assign same_month_posts = same_month_posts | push: p %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+{% assign current_prev_post = nil %}
+{% assign current_next_post = nil %}
+{% if same_month_posts.size > 0 %}
+  {% for p in same_month_posts %}
+    {% if p.url == page.url %}
+      {% assign prev_idx = forloop.index0 | plus: 1 %}
+      {% assign next_idx = forloop.index0 | minus: 1 %}
+      {% if prev_idx < same_month_posts.size %}
+        {% assign current_prev_post = same_month_posts[prev_idx] %}
+      {% endif %}
+      {% if next_idx >= 0 %}
+        {% assign current_next_post = same_month_posts[next_idx] %}
+      {% endif %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
