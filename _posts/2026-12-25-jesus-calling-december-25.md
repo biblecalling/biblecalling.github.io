@@ -1,14 +1,14 @@
 ---
 layout: post
 title: "Jesus Calling December 25, 2026: Born This Day, a Savior"
-meta_title: "Jesus Calling December 25, 2026: Born This Day A Savior"
+meta_title: "Jesus Calling December 25, 2026: Born This Day a Savior"
 date: 2026-12-25 07:00:00 +0000
 permalink: /jesus-calling-december-25/
 breadcrumb_title: "December 25"
-description: "A Jesus Calling December 25 Christmas Day reflection celebrating the birth of Christ. Rejoice in God's gift of peace and goodwill with Luke 2:11 and 2:14."
-meta_description: "A Jesus Calling December 25 Christmas Day reflection celebrating the birth of Christ. Rejoice in God's gift of peace and goodwill with Luke 2:11 and 2:14."
+description: "Jesus Calling Dec 25, 2026: an original Christmas Day reflection on Luke 2:11 and 2:14, with a short prayer and simple ways to celebrate our Savior."
+meta_description: "Jesus Calling Dec 25, 2026: an original Christmas Day reflection on Luke 2:11 and 2:14, with a short prayer and simple ways to celebrate our Savior."
 categories: ["Jesus Calling", "Daily Devotional"]
-tags: ["Jesus Calling","December 25 Devotional","Christmas Day","Born This Day","Luke 2 11","Savior Born"]
+tags: ["Jesus Calling","December 25 Devotional","Christmas Day Devotional","Savior Born","Luke 2 11","Luke 2 14"]
 keywords: "Jesus Calling December 25 2026, Jesus Calling December 25, Christmas Day devotional, Savior born, Luke 2 11, Luke 2 14, good tidings of great joy"
 author: "Jesus Calling Editorial Team"
 ---
@@ -16,59 +16,42 @@ author: "Jesus Calling Editorial Team"
 {% include reflection-callout.html %}
 
 <h2>Quick Answer</h2>
-<p class="lead">
-  This Christmas Day reflection for Jesus Calling December 25 celebrates the good news: a Savior is born for you.
-</p>
+<p class="lead">This Jesus Calling December 25 reflection celebrates the heart of Christmas: a Savior has been born for you. It is an original reflection, not affiliated with or replacing Sarah Young's book.</p>
 
-<h2>Scripture for Today</h2>
+<h2>Jesus Calling Dec 25 Scripture: Luke 2:11 and 2:14</h2>
 <div class="scripture-highlight">
   <div class="scripture-highlight-title">Luke 2:11 (KJV)</div>
-  <blockquote class="scripture-highlight-text">
-    &ldquo;For unto you is born this day in the city of David a Saviour, which is Christ the Lord.&rdquo;
-  </blockquote>
-  <div class="scripture-highlight-ref">&mdash; Luke 2:11 (KJV)</div>
+  <p class="scripture-highlight-text">"For unto you is born this day in the city of David a Saviour, which is Christ the Lord."</p>
 </div>
-
 <div class="scripture-highlight">
   <div class="scripture-highlight-title">Luke 2:14 (KJV)</div>
-  <blockquote class="scripture-highlight-text">
-    &ldquo;Glory to God in the highest, and on earth peace, good will toward men.&rdquo;
-  </blockquote>
-  <div class="scripture-highlight-ref">&mdash; Luke 2:14 (KJV)</div>
+  <p class="scripture-highlight-text">"Glory to God in the highest, and on earth peace, good will toward men."</p>
 </div>
 
 {% include cta-journal-mid.html %}
 
-<h2>Reflection: Born for You</h2>
-<p>The angel said, "unto you is born this day... a Saviour." Not only to the world in general, but to you personally. Christmas is God's gift with your name on the tag.</p>
+<h2>Jesus Calling December 25: Born for You</h2>
+<p>The first people to hear the Christmas news were not kings or priests. They were shepherds working through an ordinary night. Into their routine came an announcement that changed everything: a Saviour was born, and He was born unto you.</p>
+<p>Those two words make Christmas personal. God did not send a distant message or a set of instructions. He came near, as a child who could be seen and held. Whatever this year has brought, you are not outside the reach of that gift.</p>
+<p>The angels also spoke of peace on earth. This peace does not depend on a perfect day. It can be present at a crowded table, in a quiet room, or beside an empty chair. If Christmas feels heavy for you, you don't have to pretend. Jesus came into a world that needed comfort, and you can come to Him just as you are.</p>
+<p>The shepherds did not stay where they were. They went to see the child, and they returned praising God. We can follow the same simple path today: come to Him, receive the good news, and share it with someone else.</p>
 
-<p>Amid the gifts, food, and family, hold on to that one truth: you have a Savior who loves you enough to come. Merry Christmas.</p>
-
-<p>Beneath all the wrapping paper, carols, and festive meals lies the eternal heartbeat of history: God stepped onto earth to redeem you. May His living peace settle over your heart today and keep you anchored in His endless grace.</p>
-
-<h2>Try This Today</h2>
-<ul class="devotional-action-list" style="line-height: 1.8;">
-  <li><strong>Say Merry Christmas in Faith:</strong> Say "Merry Christmas" with sincere gratitude for Christ's birth to everyone you greet.</li>
-  <li><strong>Pause in Silent Wonder:</strong> Take 60 seconds amid family festivities to whisper: "Thank You for coming, Jesus."</li>
-  <li><strong>Share Joy Generously:</strong> Show Christlike kindness, patience, and love to everyone around your table.</li>
+<h2>Jesus Calling 12/25: Try This Today</h2>
+<ul class="devotional-action-list">
+  <li>Read Luke 2:8-20 slowly, alone or with your family.</li>
+  <li>Pause for one minute and say, "Thank You for coming, Jesus."</li>
+  <li>Call or message someone who may be alone this Christmas.</li>
 </ul>
 
-<h2>Prayer for Today</h2>
+<h2>Jesus Calling December 25, 2026 Prayer</h2>
 <div class="prayer-box">
-  <div class="prayer-box-title">Daily Prayer &mdash; December 25, 2026</div>
-  <p>
-    <em>
-    Glory to You, God, in the highest!<br>
-    Thank You for the gift of Your Son, my Savior. Fill my heart with peace and joy this Christmas Day.<br>
-    In the name of Christ the Lord,<br>
-    Amen.
-    </em>
-  </p>
+  <div class="prayer-box-title">A Daily Prayer</div>
+  <p><em>Father, thank You for the gift of Your Son. Help me receive Him with a humble and grateful heart. Fill my home with Your peace, comfort those who are hurting, and show me someone I can love today. In Jesus' name, Amen.</em></p>
 </div>
 
-<h2>Question to Carry This Week</h2>
-<div class="reflection-question-box" style="margin: 1.5rem 0; padding: 1.25rem 1.5rem; background: var(--color-bg-alt); border-left: 4px solid var(--color-accent); border-radius: 6px;">
-  <strong>Question to ponder:</strong> How can I celebrate Jesus today, not only the holiday?
+<h2>Question to Carry Today</h2>
+<div class="reflection-question-box">
+  <p><strong>Question to carry today:</strong> How can I celebrate Jesus, not only the holiday?</p>
 </div>
 
 {% include cta-journal-bottom.html %}
@@ -76,16 +59,16 @@ author: "Jesus Calling Editorial Team"
 <h2>Frequently Asked Questions</h2>
 <div class="faq-list">
   <div class="faq-item">
-    <h3>Why did the angels announce the birth to shepherds first?</h3>
-    <div class="faq-answer">
-      <p>Shepherds were ordinary, working-class people on the margins of society, demonstrating that God's good news of grace is offered freely to all.</p>
-    </div>
+    <h3>What is the theme of this Jesus Calling Dec 25 reflection?</h3>
+    <p>This 12/25 reflection is about Christ's birth as God's personal gift, bringing joy and peace. For Sarah Young's original reading, please see the official Jesus Calling book.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Why did the angels announce the birth to shepherds?</h3>
+    <p>Luke does not state the reason. Many Christians see it as a sign that the good news is for ordinary and overlooked people too.</p>
   </div>
   <div class="faq-item">
     <h3>What does "Christ" mean?</h3>
-    <div class="faq-answer">
-      <p>It is the Greek translation of the Hebrew "Messiah," meaning the Anointed One chosen by God to deliver His people.</p>
-    </div>
+    <p>"Christ" comes from the Greek word for the Hebrew "Messiah," meaning "Anointed One."</p>
   </div>
 </div>
 
@@ -93,7 +76,7 @@ author: "Jesus Calling Editorial Team"
 <ul style="line-height: 1.8;">
   <li><strong>Previous Reflection:</strong> <a href="/jesus-calling-december-24/">Jesus Calling December 24: A Christmas Eve Reflection on a Humble Manger</a></li>
   <li><strong>Next Reflection:</strong> <a href="/jesus-calling-december-26/">Jesus Calling December 26: Treasuring and Pondering After Christmas</a></li>
-  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-december-20/">Jesus Calling December 20: Love Came Down on the Fourth Sunday of Advent</a></li>
+  <li><strong>Related Reflection:</strong> <a href="/jesus-calling-december-2/">Jesus Calling December 2: Emmanuel, God With Us</a></li>
   <li><strong>Series Hub:</strong> <a href="/jesus-calling-december-2026/">Explore all December 2026 devotional reflections on the December Hub Page</a></li>
 </ul>
 
