@@ -1,66 +1,52 @@
 ---
 layout: post
 title: "Jesus Calling December 29, 2026: Remembering What God Did This Year"
-meta_title: "Jesus Calling December 29, 2026: Remember God's Wonders"
+meta_title: "Jesus Calling December 29, 2026: Remember God's Works"
 date: 2026-12-29 07:00:00 +0000
 permalink: /jesus-calling-december-29/
 breadcrumb_title: "December 29"
-description: "A Jesus Calling December 29 reflection on year-end gratitude and remembering God's faithfulness throughout every season, with Psalm 77:11 and daily prayer."
-meta_description: "A Jesus Calling December 29 reflection on year-end gratitude and remembering God's faithfulness throughout every season, with Psalm 77:11 and daily prayer."
+description: "Jesus Calling Dec 29 2026: an original year-end reflection on Psalm 77:11, remembering God's faithfulness in good and hard seasons."
+meta_description: "Jesus Calling Dec 29 2026: an original year-end reflection on Psalm 77:11, remembering God's faithfulness in good and hard seasons."
 categories: ["Jesus Calling", "Daily Devotional"]
-tags: ["Jesus Calling","December 29 Devotional","Remembering God's Works","Psalm 77 11","Year-End Gratitude","God's Faithfulness"]
-keywords: "Jesus Calling December 29 2026, Jesus Calling December 29, year in review devotional, remember God's faithfulness, end of year prayer, Psalm 77 11, Ebenezer stone"
-author: "Jesus Calling Editorial Team"
+tags: ["Jesus Calling","December 29 Devotional","Year in Review","Psalm 77 11","Remember God's Works"]
+keywords: "Jesus Calling, December 29 Devotional, Year in Review, Psalm 77 11, Remember God's Works"
+author: "Bible Calling Editorial Team"
 ---
 
 {% include reflection-callout.html %}
 
 <h2>Quick Answer</h2>
-<p class="lead">
-  This reflection for Jesus Calling December 29 invites you to look back on the year and remember God's faithfulness in each season.
-</p>
+<p class="lead">This Jesus Calling December 29 2026 reflection invites you to look back before you rush ahead. It is an original reflection, not affiliated with or replacing Sarah Young's book.</p>
 
-<h2>Scripture for Today</h2>
+<h2>Jesus Calling Dec 29 Scripture: Psalm 77:11</h2>
 <div class="scripture-highlight">
   <div class="scripture-highlight-title">Psalm 77:11 (KJV)</div>
-  <blockquote class="scripture-highlight-text">
-    &ldquo;I will remember the works of the LORD: surely I will remember thy wonders of old.&rdquo;
-  </blockquote>
-  <div class="scripture-highlight-ref">&mdash; Psalm 77:11 (KJV)</div>
+  <p class="scripture-highlight-text">"I will remember the works of the LORD: surely I will remember thy wonders of old."</p>
 </div>
 
 {% include cta-journal-mid.html %}
 
-<h2>Reflection: Remembering What God Did</h2>
-<p>Before a new year begins, a short look back helps. Think of a traveler pausing on a hill to see how far the road has come.</p>
+<h2>Jesus Calling December 29: Remembering in Hard Seasons</h2>
+<p>Psalm 77 does not begin with celebration. The writer is troubled, unable to sleep and wondering whether God has forgotten to be kind. Then he makes a decision: he will remember what God has done.</p>
+<p>Remembering did not require him to hide his questions. It gave him somewhere firm to stand while he asked them.</p>
+<p>Look back over your year. Where did help arrive? Who showed up for you? Which fear never came true? Which difficulty did you get through, even though you doubted you could?</p>
+<p>Some things may still hurt. You do not need to call a loss good in order to thank God for staying near. Sorrow and mercy can sit on the same page.</p>
+<h3>A Simple Way to Review the Year</h3>
+<p>Divide a page into four parts, one for every three months. Under each, write one challenge, one help you received and one thing you learned. Leave a space blank if nothing comes. You are not being graded.</p>
+<h3>Share What You Remember</h3>
+<p>The Psalms were sung together, and your memory of God's help may encourage someone who cannot see hope right now. Over a meal or a phone call, ask, "What helped you get through this year?" Listen before you speak.</p>
 
-<p>Don't only count successes. Notice where God helped, protected, taught, or comforted you. Even hard seasons often contain quiet mercies. Write them down so that they strengthen your trust for the year ahead.</p>
-
-<p>Reviewing the past twelve months with spiritual eyes uncovers countless hidden mercies. When we remember how God carried us through past storms, our courage for tomorrow is renewed.</p>
-
-<h2>Try This Today</h2>
-<ul class="devotional-action-list" style="line-height: 1.8;">
-  <li><strong>Write a Faithfulness List:</strong> Write down five specific ways God proved faithful and answered prayers this past year.</li>
-  <li><strong>Thank a Helper:</strong> Send a message of gratitude to someone who supported or prayed for you this year.</li>
-  <li><strong>Release Regret to God:</strong> Consciously hand over any regrets or disappointments to God's redeeming mercy.</li>
+<h2>Jesus Calling 12/29: Try This Today</h2>
+<ul class="devotional-action-list">
+  <li>Write five moments when you saw God's care this year.</li>
+  <li>Thank someone who supported or prayed for you.</li>
+  <li>Tell God honestly about one disappointment.</li>
 </ul>
 
 <h2>Prayer for Today</h2>
 <div class="prayer-box">
-  <div class="prayer-box-title">Daily Prayer &mdash; December 29, 2026</div>
-  <p>
-    <em>
-    Lord,<br>
-    thank You for carrying me through this year. Help me remember Your enduring faithfulness and trust You with the days ahead.<br>
-    In Jesus' name,<br>
-    Amen.
-    </em>
-  </p>
-</div>
-
-<h2>Question to Carry This Week</h2>
-<div class="reflection-question-box" style="margin: 1.5rem 0; padding: 1.25rem 1.5rem; background: var(--color-bg-alt); border-left: 4px solid var(--color-accent); border-radius: 6px;">
-  <strong>Question to ponder:</strong> Where did I see God at work this year?
+  <div class="prayer-box-title">A Daily Prayer</div>
+  <p><em>Lord, help me remember Your faithfulness. Thank You for the help I noticed and the care I missed. Heal what still hurts and strengthen my trust. Amen.</em></p>
 </div>
 
 {% include cta-journal-bottom.html %}
@@ -68,16 +54,12 @@ author: "Jesus Calling Editorial Team"
 <h2>Frequently Asked Questions</h2>
 <div class="faq-list">
   <div class="faq-item">
-    <h3>Why is remembering God's deeds so central in the Bible?</h3>
-    <div class="faq-answer">
-      <p>Remembering combats spiritual amnesia, anchors our faith in proven truth, and guards our hearts against fear and anxiety.</p>
-    </div>
+    <h3>What is this Jesus Calling Dec 29 reflection about?</h3>
+    <p>Year-end gratitude and remembering God's works.</p>
   </div>
   <div class="faq-item">
-    <h3>What if this past year was marked by deep sorrow or hardship?</h3>
-    <div class="faq-answer">
-      <p>Be gentle with your heart. Scripture invites honest lament, knowing God weeps with us and His sustaining grace remains true even in grief.</p>
-    </div>
+    <h3>What if my year was very painful?</h3>
+    <p>You can bring your grief to God as it is, and also ask someone you trust for support.</p>
   </div>
 </div>
 
