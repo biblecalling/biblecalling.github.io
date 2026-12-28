@@ -4,18 +4,37 @@
 
 <!-- Google Search Console Verification -->
 <meta name="google-site-verification" content="5rS3sqhLSWjA_1Yh1JU47OHI8tKYJrR4tznPqUFVX94" />
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-CGBPXFRX5L"></script>
+<!-- Google tag (gtag.js) & AdSense (Deferred until interaction or load) -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-CGBPXFRX5L');
-</script>
 
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8673020428914306"
-     crossorigin="anonymous"></script>
+  (function () {
+    var loaded = false;
+    function loadGoogleScripts() {
+      if (loaded) return;
+      loaded = true;
+
+      var g = document.createElement('script');
+      g.async = true;
+      g.src = 'https://www.googletagmanager.com/gtag/js?id=G-CGBPXFRX5L';
+      document.head.appendChild(g);
+
+      var a = document.createElement('script');
+      a.async = true;
+      a.crossOrigin = 'anonymous';
+      a.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8673020428914306';
+      document.head.appendChild(a);
+    }
+
+    ['scroll', 'mousemove', 'touchstart', 'keydown'].forEach(function (evt) {
+      window.addEventListener(evt, loadGoogleScripts, { once: true, passive: true });
+    });
+    setTimeout(loadGoogleScripts, 3500);
+  })();
+</script>
 
 <!-- SEO Meta Tags -->
 {% if page.meta_description and page.meta_description != "" %}
