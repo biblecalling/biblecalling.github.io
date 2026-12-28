@@ -6447,3 +6447,29 @@ blockquote {
 
 
 
+
+/* Google Preferred Sources Pill Button */
+.google-preferred-wrap {
+  margin-top: 12px;
+}
+
+.google-preferred-btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: #f4efe6;
+  color: #3d3522;
+  border: 1px solid #d4c5a9;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.google-preferred-btn:hover,
+.google-preferred-btn:focus-visible {
+  background-color: #ebe3d5;
+  color: #3d3522;
+  text-decoration: none;
+}
