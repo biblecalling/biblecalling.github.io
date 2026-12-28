@@ -75,8 +75,7 @@ layout: default
       <a href="https://news.google.com/swg/ui/v1/addtofavorites?hl=en-US&source=biblecallingdailydevotional.com"
          target="_blank"
          rel="noopener noreferrer"
-         class="google-preferred-btn"
-         id="google-favorites-btn">
+         class="google-preferred-btn js-google-favorites-btn">
         Add to Google Favorites
       </a>
       <p class="google-preferred-helper">See more from Bible Calling in Google Search &amp; app.</p>
@@ -85,23 +84,25 @@ layout: default
       (function () {
         // Paste your Google-issued source ID or publication token here:
         var GOOGLE_FAVORITES_SOURCE = "biblecallingdailydevotional.com";
-        var btn = document.getElementById("google-favorites-btn");
-        if (!btn) return;
+        var btns = document.querySelectorAll(".js-google-favorites-btn");
+        if (!btns.length) return;
         var targetUrl = "https://news.google.com/swg/ui/v1/addtofavorites?hl=en-US&source=" + encodeURIComponent(GOOGLE_FAVORITES_SOURCE);
-        btn.setAttribute("href", targetUrl);
-        btn.addEventListener("click", function (e) {
-          e.preventDefault();
-          var w = 520, h = 680;
-          var left = Math.max(0, Math.round((window.screen.width - w) / 2));
-          var top = Math.max(0, Math.round((window.screen.height - h) / 2));
-          var features = "width=" + w + ",height=" + h + ",left=" + left + ",top=" + top + ",resizable=yes,scrollbars=yes";
-          var popup = window.open(targetUrl, "googleFavoritesPopup", features);
-          if (!popup || popup.closed || typeof popup.closed === "undefined") {
-            window.open(targetUrl, "_blank", "noopener,noreferrer");
-          } else if (popup.focus) {
-            popup.focus();
-          }
-        });
+        for (var i = 0; i < btns.length; i++) {
+          btns[i].setAttribute("href", targetUrl);
+          btns[i].addEventListener("click", function (e) {
+            e.preventDefault();
+            var w = 520, h = 680;
+            var left = Math.max(0, Math.round((window.screen.width - w) / 2));
+            var top = Math.max(0, Math.round((window.screen.height - h) / 2));
+            var features = "width=" + w + ",height=" + h + ",left=" + left + ",top=" + top + ",resizable=yes,scrollbars=yes";
+            var popup = window.open(targetUrl, "googleFavoritesPopup", features);
+            if (!popup || popup.closed || typeof popup.closed === "undefined") {
+              window.open(targetUrl, "_blank", "noopener,noreferrer");
+            } else if (popup.focus) {
+              popup.focus();
+            }
+          });
+        }
       })();
     </script>
 
@@ -166,6 +167,17 @@ layout: default
     <!-- Share Buttons -->
     <div class="article-share-section">
       {% include share-buttons.html %}
+    </div>
+
+    <!-- Google Preferred Sources / Favorites Button (Bottom) -->
+    <div class="google-preferred-wrap">
+      <a href="https://news.google.com/swg/ui/v1/addtofavorites?hl=en-US&source=biblecallingdailydevotional.com"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="google-preferred-btn js-google-favorites-btn">
+        Add to Google Favorites
+      </a>
+      <p class="google-preferred-helper">See more from Bible Calling in Google Search &amp; app.</p>
     </div>
 
     <!-- Frequently Asked Questions Section (Visible on Post + FAQPage Schema) -->
