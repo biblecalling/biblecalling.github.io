@@ -6449,15 +6449,26 @@ blockquote {
 
 
 /* Google Preferred Sources Pill Button */
+@keyframes googleFavWarmShift {
+  0% {
+    background-color: #FFFDF8;
+    border-color: #C8B28A;
+  }
+  100% {
+    background-color: #F6EBD2;
+    border-color: #9E8354;
+  }
+}
+
 .google-preferred-wrap {
   margin-top: 16px;
-  text-align: center;
+  text-align: left;
 }
 
 .google-preferred-btn {
   display: inline-block;
   padding: 9px 18px;
-  background-color: #FFFFFF;
+  background-color: #FFFDF8;
   color: #3A2E25;
   border: 1px solid #C8B28A;
   border-radius: 9999px;
@@ -6465,20 +6476,29 @@ blockquote {
   font-size: 14px;
   font-weight: 600;
   line-height: 1.4;
+  animation: googleFavWarmShift 7s ease-in-out infinite alternate;
   transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .google-preferred-btn:hover {
-  background-color: #F7F3EA;
+  animation-play-state: paused;
+  background-color: #F6EBD2;
   border-color: #9E8354;
   color: #3A2E25;
   text-decoration: none;
 }
 
 .google-preferred-btn:focus-visible {
+  animation-play-state: paused;
   outline: 2px solid #9E8354;
   outline-offset: 2px;
-  background-color: #F7F3EA;
+  background-color: #F6EBD2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .google-preferred-btn {
+    animation: none;
+  }
 }
 
 .google-preferred-helper {
