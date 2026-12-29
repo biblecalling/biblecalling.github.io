@@ -70,17 +70,6 @@ layout: default
         </div>
       {% endif %}
 
-      <!-- Google Preferred Sources / Favorites Button -->
-    <div class="google-preferred-wrap">
-      <a href="https://news.google.com/swg/ui/v1/addtofavorites?hl=en-US&source=biblecallingdailydevotional.com"
-         target="_blank"
-         rel="noopener noreferrer"
-         class="google-fav-btn is-flicker js-google-favorites-btn">
-        Add to Google Favorites
-      </a>
-      <p class="google-preferred-helper">See more from Bible Calling in Google Search &amp; app.</p>
-    </div>
-
       <!-- Top Social Share Bar -->
       <div class="article-share-top" style="margin-top: 1.25rem;">
         {% include share-buttons.html %}
@@ -144,18 +133,7 @@ layout: default
       {% include share-buttons.html %}
     </div>
 
-    <!-- Google Preferred Sources / Favorites Button (Bottom) -->
-    <div class="google-preferred-wrap">
-      <a href="https://news.google.com/swg/ui/v1/addtofavorites?hl=en-US&source=biblecallingdailydevotional.com"
-         target="_blank"
-         rel="noopener noreferrer"
-         class="google-fav-btn is-flicker js-google-favorites-btn">
-        Add to Google Favorites
-      </a>
-      <p class="google-preferred-helper">See more from Bible Calling in Google Search &amp; app.</p>
-    </div>
-
-    <!-- Frequently Asked Questions Section (Visible on Post + FAQPage Schema) -->
+      <!-- Frequently Asked Questions Section (Visible on Post + FAQPage Schema) -->
     {% assign has_inline_faq = false %}
     {% if content contains "Frequently Asked Questions" or content contains "frequently-asked-questions" or content contains '"@type": "FAQPage"' or content contains '"@type":"FAQPage"' %}
       {% assign has_inline_faq = true %}
