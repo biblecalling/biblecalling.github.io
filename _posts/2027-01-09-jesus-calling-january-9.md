@@ -117,5 +117,5 @@ Amen.</em></p>
 </ul>
 
 <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-top: 2rem; border-top: 1px solid var(--color-border); padding-top: 1rem;">
-  <em>Inspired by the daily themes in Jesus Calling by Sarah Young. This post is an original reflection, not the book’s text. Scripture quotations are from the King James Version (KJV), which is in the public domain.</em>
+  <em>This post is an original Christian reflection and is not the text of <em>Jesus Calling</em> by Sarah Young. Scripture quotations are from the King James Version (KJV), which is in the public domain. Learn more about our <a href="/about/">independent Christian ministry</a> or explore our <a href="/devotionals/">daily devotional archive</a>.</em>
 </p>

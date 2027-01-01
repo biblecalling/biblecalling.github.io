@@ -83,6 +83,6 @@ Many begin with the Gospel of John or the Psalms.
 * **Related Reflection:** [Jesus Calling November 24: Asking God for Wisdom You Don't Have](/jesus-calling-november-24/)
 * **Series Hub:** [Explore all November 2026 devotional reflections on the November Hub Page](/jesus-calling-november-2026/)
 
-<p style="font-size: 0.85rem; color: var(--color-text-muted); margin-top: 2rem;">
-  <em>Inspired by today's reading in Jesus Calling by Sarah Young. This post is an original reflection, not the book's text. Scripture quotations are from the King James Version (KJV), public domain.</em>
+<p style="font-size: 0.85rem; color: var(--color-text-muted); margin-top: 2rem; border-top: 1px solid var(--color-border); padding-top: 1rem;">
+  <em>This post is an original Christian reflection and is not the text of <em>Jesus Calling</em> by Sarah Young. Scripture quotations are from the King James Version (KJV), which is in the public domain. Learn more about our <a href="/about/">independent Christian ministry</a> or explore our <a href="/devotionals/">daily devotional archive</a>.</em>
 </p>
