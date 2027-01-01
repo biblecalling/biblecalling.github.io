@@ -26,12 +26,25 @@
   {% endif %}
 {% endif %}
 
+{% assign is_god_calling = false %}
+{% if page.url contains '/god-calling-' %}
+  {% assign is_god_calling = true %}
+{% endif %}
+
 {% assign same_month_posts = "" | split: "" %}
 {% if current_ym != "" %}
   {% for p in site.posts %}
     {% assign p_ym = p.date | date: "%Y-%m" %}
     {% if p_ym == current_ym %}
-      {% assign same_month_posts = same_month_posts | push: p %}
+      {% if is_god_calling %}
+        {% if p.url contains '/god-calling-' %}
+          {% assign same_month_posts = same_month_posts | push: p %}
+        {% endif %}
+      {% else %}
+        {% unless p.url contains '/god-calling-' %}
+          {% assign same_month_posts = same_month_posts | push: p %}
+        {% endunless %}
+      {% endif %}
     {% endif %}
   {% endfor %}
 {% endif %}
