@@ -38,7 +38,19 @@
 
       <!-- Blog Cards Grid (Dynamically populated from site.posts) -->
       <div class="footer-blog-grid">
-        {% if page.layout == "post" %}{% unless same_month_posts %}{% include same-month-posts.html %}{% endunless %}{% assign footer_source_posts = same_month_posts %}{% else %}{% assign footer_source_posts = site.posts %}{% endif %}
+        {% if page.url contains '/god-calling' %}
+  {% assign footer_source_posts = "" | split: "" %}
+  {% for fp in site.posts %}
+    {% if fp.url contains '/god-calling-' %}
+      {% assign footer_source_posts = footer_source_posts | push: fp %}
+    {% endif %}
+  {% endfor %}
+{% elsif page.layout == "post" %}
+  {% unless same_month_posts %}{% include same-month-posts.html %}{% endunless %}
+  {% assign footer_source_posts = same_month_posts %}
+{% else %}
+  {% assign footer_source_posts = site.posts %}
+{% endif %}
         {% assign footer_posts = footer_source_posts | slice: 0, 3 %}
         {% for post in footer_posts %}
           {% assign post_words = post.content | number_of_words %}
@@ -116,7 +128,19 @@
       <div class="footer-col footer-col-recent-blogs">
         <h3 class="footer-heading">Recent Blogs</h3>
         <ul class="footer-links">
-          {% if page.layout == "post" %}{% unless same_month_posts %}{% include same-month-posts.html %}{% endunless %}{% assign footer_source_posts = same_month_posts %}{% else %}{% assign footer_source_posts = site.posts %}{% endif %}
+          {% if page.url contains '/god-calling' %}
+  {% assign footer_source_posts = "" | split: "" %}
+  {% for fp in site.posts %}
+    {% if fp.url contains '/god-calling-' %}
+      {% assign footer_source_posts = footer_source_posts | push: fp %}
+    {% endif %}
+  {% endfor %}
+{% elsif page.layout == "post" %}
+  {% unless same_month_posts %}{% include same-month-posts.html %}{% endunless %}
+  {% assign footer_source_posts = same_month_posts %}
+{% else %}
+  {% assign footer_source_posts = site.posts %}
+{% endif %}
           {% for p in footer_source_posts limit: 5 %}
             <li>
               <a href="{{ p.url | relative_url }}" title="{{ p.title | escape }}" class="footer-recent-post-link">
