@@ -17,7 +17,7 @@ layout: default
         Welcome to {{ site.title }} &mdash; your quiet sanctuary for Christ-centered encouragement, <a href="{{ site.baseurl }}/prayer/">daily prayer guides</a>, <a href="{{ site.baseurl }}/bible/">biblical wisdom and scripture reflections</a>, and <a href="{{ site.baseurl }}/devotionals/">uplifting daily devotionals</a> to nourish your walk with God.
       </p>
       <div class="hero-actions">
-        <a id="today-devotional-btn" href="{{ '/jesus-calling/' | relative_url }}" class="btn btn-primary">
+        <a id="today-devotional-btn" href="{{ '/jesus-calling/' | relative_url }}" class="btn btn-primary js-today-devotional-link">
           <span>Read Today's Devotional</span>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
         </a>
@@ -314,12 +314,13 @@ layout: default
 
 <script>
   (function () {
-    var btn = document.getElementById('today-devotional-btn');
-    if (!btn) return;
+    var links = document.querySelectorAll('.js-today-devotional-link');
+    if (!links.length) return;
     var months = ['january','february','march','april','may','june','july','august','september','october','november','december'];
     var now = new Date();
-    var monthName = months[now.getMonth()];
-    var dayNum = now.getDate();
-    btn.setAttribute('href', '/jesus-calling-' + monthName + '-' + dayNum + '/');
+    var targetHref = '/jesus-calling-' + months[now.getMonth()] + '-' + now.getDate() + '/';
+    for (var i = 0; i < links.length; i++) {
+      links[i].setAttribute('href', targetHref);
+    }
   })();
 </script>
