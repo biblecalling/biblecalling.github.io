@@ -317,11 +317,20 @@ layout: default
   (function () {
     var links = document.querySelectorAll('.js-today-devotional-link');
     if (!links.length) return;
-    var months = ['january','february','march','april','may','june','july','august','september','october','november','december'];
-    var now = new Date();
-    var targetHref = '/jesus-calling-' + months[now.getMonth()] + '-' + now.getDate() + '/';
-    for (var i = 0; i < links.length; i++) {
-      links[i].setAttribute('href', targetHref);
+    var parts = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/New_York',
+      month: 'long',
+      day: 'numeric'
+    }).formatToParts(new Date());
+    var month = '', day = '';
+    for (var i = 0; i < parts.length; i++) {
+      if (parts[i].type === 'month') month = parts[i].value.toLowerCase();
+      if (parts[i].type === 'day') day = String(parseInt(parts[i].value, 10));
+    }
+    if (!month || !day) return;
+    var targetHref = '/jesus-calling-' + month + '-' + day + '/';
+    for (var j = 0; j < links.length; j++) {
+      links[j].setAttribute('href', targetHref);
     }
   })();
 </script>
