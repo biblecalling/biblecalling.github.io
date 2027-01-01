@@ -69,7 +69,7 @@ author: "Bible Calling Editorial Team"
   </div>
   <div class="faq-item">
     <h3>Is this the official Jesus Calling reading?</h3>
-    <p>No. This is an independent reflection. For Sarah Young's original December 26 reading, please see the official Jesus Calling book.</p>
+    <p>No. This is an independent reflection. For Sarah Young's original December 26 reading, please see the official Jesus Calling book or listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
   </div>
 </div>
 

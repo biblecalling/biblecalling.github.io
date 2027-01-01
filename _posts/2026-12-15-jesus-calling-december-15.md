@@ -70,7 +70,7 @@ author: "Jesus Calling Editorial Team"
   <div class="faq-item">
     <h3>Is it normal for grief to return at Christmas?</h3>
     <div class="faq-answer">
-      <p>Yes. Anniversaries and traditions often stir memories.</p>
+      <p>Yes. Anniversaries and traditions often stir memories. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
     </div>
   </div>
   <div class="faq-item">

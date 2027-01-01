@@ -61,6 +61,8 @@ What is the first thing I reach for each morning, and what would change if I rea
 
 {% include cta-journal-bottom.html %}
 
+If you prefer audio, you can also explore the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.
+
 ## Frequently Asked Questions
 
 ### What if I'm not a morning person?

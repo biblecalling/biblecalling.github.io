@@ -60,6 +60,8 @@ Where have I avoided asking for help?
 
 {% include cta-journal-bottom.html %}
 
+If you prefer audio, you can also explore the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.
+
 ## Frequently Asked Questions
 
 ### How long does it take to receive wisdom?

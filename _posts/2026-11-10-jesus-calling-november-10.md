@@ -64,6 +64,8 @@ In what area of your life are you currently working hard for God without first p
 
 {% include cta-journal-bottom.html %}
 
+If you prefer audio, you can also explore the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.
+
 ## Frequently Asked Questions
 
 ### What does it mean to "abide" in Christ according to John 15?

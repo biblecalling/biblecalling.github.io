@@ -67,6 +67,8 @@ What spiritual depth or trust might God be cultivating in your heart that a fast
 
 {% include cta-journal-bottom.html %}
 
+If you prefer audio, you can also explore the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.
+
 ## Frequently Asked Questions
 
 ### Does biblical waiting mean taking no practical action?

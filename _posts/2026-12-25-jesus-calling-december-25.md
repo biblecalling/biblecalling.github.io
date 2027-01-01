@@ -62,7 +62,7 @@ author: "Jesus Calling Editorial Team"
 <div class="faq-list">
   <div class="faq-item">
     <h3>What is the theme of this Jesus Calling Dec 25 reflection?</h3>
-    <p>This 12/25 reflection is about Christ's birth as God's personal gift, bringing joy and peace. For Sarah Young's original reading, please see the official Jesus Calling book.</p>
+    <p>This 12/25 reflection is about Christ's birth as God's personal gift, bringing joy and peace. For Sarah Young's original reading, please see the official Jesus Calling book or listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
   </div>
   <div class="faq-item">
     <h3>Why did the angels announce the birth to shepherds?</h3>

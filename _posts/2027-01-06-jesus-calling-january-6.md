@@ -95,7 +95,7 @@ Amen.</em></p>
 <div class="faq-list">
   <div class="faq-item">
     <h3>What is Epiphany?</h3>
-    <p>Epiphany is celebrated on January 6 in many Christian traditions. It marks the visit of the wise men and, more broadly, the revealing of Jesus to the nations.</p>
+    <p>Epiphany is celebrated on January 6 in many Christian traditions. It marks the visit of the wise men and, more broadly, the revealing of Jesus to the nations. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
   </div>
   <div class="faq-item">
     <h3>How many wise men were there?</h3>

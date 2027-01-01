@@ -91,6 +91,8 @@ Paul's pattern in Philippians 4 contains three vital steps: naming the issue hon
 
 {% include cta-journal-bottom.html %}
 
+If you prefer audio, you can also explore the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.
+
 ## Frequently Asked Questions
 
 ### Is experiencing anxiety a sin or spiritual defect?

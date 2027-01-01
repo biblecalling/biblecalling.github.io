@@ -69,6 +69,8 @@ What decision would feel significantly lighter if you committed to asking God fo
 
 {% include cta-journal-bottom.html %}
 
+If you prefer audio, you can also explore the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.
+
 ## Frequently Asked Questions
 
 ### Does feeling nervous or unsettled mean I am making the wrong decision?

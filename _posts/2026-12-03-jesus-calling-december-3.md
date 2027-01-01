@@ -70,7 +70,7 @@ author: "Jesus Calling Editorial Team"
   <div class="faq-item">
     <h3>What is the purpose of Advent?</h3>
     <div class="faq-answer">
-      <p>It is a season of preparation for Christ's coming.</p>
+      <p>It is a season of preparation for Christ's coming. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
     </div>
   </div>
   <div class="faq-item">

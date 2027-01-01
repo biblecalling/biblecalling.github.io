@@ -96,6 +96,8 @@ Jesus Calling October 24 focuses on the vital necessity of unwinding in the Shep
 
 {% include cta-journal-bottom.html %}
 
+If you prefer audio, you can also explore the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.
+
 ## Frequently Asked Questions
 
 ### What is Jesus Calling October 24 about?

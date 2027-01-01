@@ -65,6 +65,8 @@ Who in your path needs you to be an intentional voice of spiritual comfort, list
 
 {% include cta-journal-bottom.html %}
 
+If you prefer audio, you can also explore the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.
+
 ## Frequently Asked Questions
 
 ### What should I do if I have experienced church hurt or feel unwelcome?

@@ -56,7 +56,7 @@ author: "Bible Calling Editorial Team"
 <div class="faq-list">
   <div class="faq-item">
     <h3>What is the theme of this Jesus Calling Dec 28 reflection?</h3>
-    <p>Worshipping Jesus and offering Him what we value.</p>
+    <p>Worshipping Jesus and offering Him what we value. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
   </div>
   <div class="faq-item">
     <h3>Were there three wise men?</h3>

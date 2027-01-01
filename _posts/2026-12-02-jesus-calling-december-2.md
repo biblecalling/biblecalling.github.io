@@ -70,7 +70,7 @@ author: "Jesus Calling Editorial Team"
   <div class="faq-item">
     <h3>What does Emmanuel mean?</h3>
     <div class="faq-answer">
-      <p>A Hebrew name meaning "God with us."</p>
+      <p>A Hebrew name meaning "God with us." You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
     </div>
   </div>
   <div class="faq-item">

@@ -97,7 +97,7 @@ Amen.</em></p>
 <div class="faq-list">
   <div class="faq-item">
     <h3>What does “I will restore the years that the locust hath eaten” mean?</h3>
-    <p>It is God’s promise to Israel after a devastating locust plague. It means that He can bring renewal and abundance even after great loss. Many Christians take it as a picture of God’s power to redeem hard seasons.</p>
+    <p>It is God’s promise to Israel after a devastating locust plague. It means that He can bring renewal and abundance even after great loss. Many Christians take it as a picture of God’s power to redeem hard seasons. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
   </div>
   <div class="faq-item">
     <h3>Is it ever too late to start following God?</h3>

@@ -95,7 +95,7 @@ Amen.</em></p>
 <div class="faq-list">
   <div class="faq-item">
     <h3>Is it a sin to feel anxious?</h3>
-    <p>Feeling anxious is a human experience, not automatically a sin. The Bible’s response is not condemnation but invitation. It invites us to bring our worries to God, who cares for us (1 Peter 5:7).</p>
+    <p>Feeling anxious is a human experience, not automatically a sin. The Bible’s response is not condemnation but invitation. It invites us to bring our worries to God, who cares for us (1 Peter 5:7). You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
   </div>
   <div class="faq-item">
     <h3>What does “the peace of God which passeth all understanding” mean?</h3>

@@ -70,7 +70,7 @@ author: "Jesus Calling Editorial Team"
   <div class="faq-item">
     <h3>Why did God wait so long to send Jesus?</h3>
     <div class="faq-answer">
-      <p>Scripture says He acted in "the fulness of the time," meaning at the right moment.</p>
+      <p>Scripture says He acted in "the fulness of the time," meaning at the right moment. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
     </div>
   </div>
   <div class="faq-item">

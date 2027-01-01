@@ -93,7 +93,7 @@ Amen.</em></p>
 <div class="faq-list">
   <div class="faq-item">
     <h3>Where does the Bible say God’s mercies are new every morning?</h3>
-    <p>It is in Lamentations 3:22–23. The writer says the Lord’s compassions never fail and are new every morning, even though he was writing during a time of great loss.</p>
+    <p>It is in Lamentations 3:22–23. The writer says the Lord’s compassions never fail and are new every morning, even though he was writing during a time of great loss. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
   </div>
   <div class="faq-item">
     <h3>Are New Year’s resolutions wrong for Christians?</h3>

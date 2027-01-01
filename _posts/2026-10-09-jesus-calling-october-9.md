@@ -95,6 +95,8 @@ Jesus Calling October 9 focuses on bringing complaints and frustrations directly
 
 {% include cta-journal-bottom.html %}
 
+If you prefer audio, you can also explore the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.
+
 ## Frequently Asked Questions
 
 ### What is Jesus Calling October 9 about?

@@ -93,7 +93,7 @@ Amen.</em></p>
 <div class="faq-list">
   <div class="faq-item">
     <h3>Does the Bible say to give thanks for everything?</h3>
-    <p>Not exactly. 1 Thessalonians 5:18 says to give thanks “in every thing,” which means in every situation. God does not ask us to pretend that painful events are good.</p>
+    <p>Not exactly. 1 Thessalonians 5:18 says to give thanks “in every thing,” which means in every situation. God does not ask us to pretend that painful events are good. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
   </div>
   <div class="faq-item">
     <h3>Why is gratitude important for Christians?</h3>

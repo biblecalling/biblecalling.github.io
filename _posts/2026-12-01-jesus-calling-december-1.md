@@ -70,7 +70,7 @@ author: "Jesus Calling Editorial Team"
   <div class="faq-item">
     <h3>How do I find quiet time when I'm busy?</h3>
     <div class="faq-answer">
-      <p>Start with a few minutes, link it to an existing habit, and protect it.</p>
+      <p>Start with a few minutes, link it to an existing habit, and protect it. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
     </div>
   </div>
   <div class="faq-item">

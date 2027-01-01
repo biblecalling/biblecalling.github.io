@@ -72,7 +72,7 @@ author: "Jesus Calling Editorial Team"
   <div class="faq-item">
     <h3>What is the Magnificat?</h3>
     <div class="faq-answer">
-      <p>The title given to Mary's hymn of praise in Luke 1:46–55, taken from the Latin translation of the first word: "Magnificat anima mea Dominum" (My soul magnifies the Lord).</p>
+      <p>The title given to Mary's hymn of praise in Luke 1:46–55, taken from the Latin translation of the first word: "Magnificat anima mea Dominum" (My soul magnifies the Lord). You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
     </div>
   </div>
   <div class="faq-item">

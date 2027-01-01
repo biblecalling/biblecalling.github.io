@@ -89,7 +89,7 @@ Amen.</em></p>
 <div class="faq-list">
   <div class="faq-item">
     <h3>Does God still speak today?</h3>
-    <p>Yes. The Bible teaches that God is still involved with His people. The clearest way He speaks is through Scripture, and He can also bring peace, conviction, or timely words through other believers.</p>
+    <p>Yes. The Bible teaches that God is still involved with His people. The clearest way He speaks is through Scripture, and He can also bring peace, conviction, or timely words through other believers. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
   </div>
   <div class="faq-item">
     <h3>How do I know if it is really God’s voice?</h3>

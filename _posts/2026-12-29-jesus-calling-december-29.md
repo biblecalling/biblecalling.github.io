@@ -57,7 +57,7 @@ author: "Bible Calling Editorial Team"
 <div class="faq-list">
   <div class="faq-item">
     <h3>What is this Jesus Calling Dec 29 reflection about?</h3>
-    <p>Year-end gratitude and remembering God's works.</p>
+    <p>Year-end gratitude and remembering God's works. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
   </div>
   <div class="faq-item">
     <h3>What if my year was very painful?</h3>

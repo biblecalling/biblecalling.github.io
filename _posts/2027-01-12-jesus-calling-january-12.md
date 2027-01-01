@@ -97,7 +97,7 @@ Amen.</em></p>
 <div class="faq-list">
   <div class="faq-item">
     <h3>Does the Bible say it is wrong to be afraid?</h3>
-    <p>No. The Bible shows many faithful people who felt fear. It does not condemn the feeling. It invites us to bring our fear to God and trust Him.</p>
+    <p>No. The Bible shows many faithful people who felt fear. It does not condemn the feeling. It invites us to bring our fear to God and trust Him. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
   </div>
   <div class="faq-item">
     <h3>What does “fear not” mean in Isaiah 41:10?</h3>

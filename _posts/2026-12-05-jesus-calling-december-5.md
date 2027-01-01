@@ -70,7 +70,7 @@ author: "Jesus Calling Editorial Team"
   <div class="faq-item">
     <h3>How do I receive God's peace?</h3>
     <div class="faq-answer">
-      <p>Pray with thanksgiving, as the verses before it describe.</p>
+      <p>Pray with thanksgiving, as the verses before it describe. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
     </div>
   </div>
   <div class="faq-item">

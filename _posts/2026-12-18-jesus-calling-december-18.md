@@ -72,7 +72,7 @@ author: "Jesus Calling Editorial Team"
   <div class="faq-item">
     <h3>Do I need a big home to practice hospitality?</h3>
     <div class="faq-answer">
-      <p>No. Genuine Christian hospitality is an attitude of the heart, not an architectural display. Warmth, kindness, and presence matter far more than square footage.</p>
+      <p>No. Genuine Christian hospitality is an attitude of the heart, not an architectural display. Warmth, kindness, and presence matter far more than square footage. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
     </div>
   </div>
   <div class="faq-item">

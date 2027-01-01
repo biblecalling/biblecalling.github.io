@@ -92,7 +92,7 @@ Amen.</em></p>
 <div class="faq-list">
   <div class="faq-item">
     <h3>How do I know what God’s will is for me?</h3>
-    <p>Look first at what the Bible clearly says. Then pray, seek wise advice, and consider your gifts and circumstances. God often guides one step at a time, and He is patient with us as we learn.</p>
+    <p>Look first at what the Bible clearly says. Then pray, seek wise advice, and consider your gifts and circumstances. God often guides one step at a time, and He is patient with us as we learn. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
   </div>
   <div class="faq-item">
     <h3>Does “lean not unto thine own understanding” mean I should not think?</h3>

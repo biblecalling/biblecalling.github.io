@@ -60,7 +60,7 @@ author: "Bible Calling Editorial Team"
 <div class="faq-list">
   <div class="faq-item">
     <h3>What is the theme of this Jesus Calling Dec 30 reflection?</h3>
-    <p>Entering the new year with wisdom and trust.</p>
+    <p>Entering the new year with wisdom and trust. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
   </div>
   <div class="faq-item">
     <h3>Are New Year resolutions biblical?</h3>

@@ -70,7 +70,7 @@ author: "Jesus Calling Editorial Team"
   <div class="faq-item">
     <h3>Was Mary afraid?</h3>
     <div class="faq-answer">
-      <p>The text says she was troubled at first, then trusted.</p>
+      <p>The text says she was troubled at first, then trusted. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
     </div>
   </div>
   <div class="faq-item">

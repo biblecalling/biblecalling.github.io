@@ -92,7 +92,7 @@ Amen.</em></p>
 <div class="faq-list">
   <div class="faq-item">
     <h3>What does “my times are in thy hand” mean?</h3>
-    <p>It means that every season and event of your life is held by God. Nothing that happens to you is outside His knowledge or care.</p>
+    <p>It means that every season and event of your life is held by God. Nothing that happens to you is outside His knowledge or care. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
   </div>
   <div class="faq-item">
     <h3>Is it wrong to feel sad at the end of the year?</h3>

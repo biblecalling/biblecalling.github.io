@@ -72,7 +72,7 @@ author: "Jesus Calling Editorial Team"
   <div class="faq-item">
     <h3>Why does God sometimes speak softly?</h3>
     <div class="faq-answer">
-      <p>Scripture suggests He draws us close rather than overwhelming us. A whisper requires proximity and attentive listening, inviting intimacy.</p>
+      <p>Scripture suggests He draws us close rather than overwhelming us. A whisper requires proximity and attentive listening, inviting intimacy. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
     </div>
   </div>
   <div class="faq-item">

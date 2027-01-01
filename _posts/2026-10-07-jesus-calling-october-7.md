@@ -95,6 +95,8 @@ Jesus Calling October 7 focuses on releasing anxious worries to God so that our 
 
 {% include cta-journal-bottom.html %}
 
+If you prefer audio, you can also explore the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.
+
 ## Frequently Asked Questions
 
 ### What is Jesus Calling October 7 about?

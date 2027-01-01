@@ -90,7 +90,7 @@ Amen.</em></p>
 <div class="faq-list">
   <div class="faq-item">
     <h3>What does “the day of small things” mean in Zechariah 4:10?</h3>
-    <p>It refers to a time of small, humble beginnings. In Zechariah’s day it meant the rebuilding of the temple, which started in a modest way. The verse reminds us that God does not look down on small starts.</p>
+    <p>It refers to a time of small, humble beginnings. In Zechariah’s day it meant the rebuilding of the temple, which started in a modest way. The verse reminds us that God does not look down on small starts. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
   </div>
   <div class="faq-item">
     <h3>Does God care about small acts of obedience?</h3>

@@ -72,7 +72,7 @@ author: "Jesus Calling Editorial Team"
   <div class="faq-item">
     <h3>Does Luke 1:37 mean God will give me whatever I want?</h3>
     <div class="faq-answer">
-      <p>No. It means nothing is outside God's sovereign capacity to accomplish according to His holy will and righteous timing.</p>
+      <p>No. It means nothing is outside God's sovereign capacity to accomplish according to His holy will and righteous timing. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
     </div>
   </div>
   <div class="faq-item">

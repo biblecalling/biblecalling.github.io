@@ -68,6 +68,8 @@ What small, ordinary gift from this past week have you enjoyed, but not yet paus
 
 {% include cta-journal-bottom.html %}
 
+If you prefer audio, you can also explore the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.
+
 ## Frequently Asked Questions
 
 ### What if I am going through a painful season and do not feel thankful?

@@ -92,7 +92,7 @@ Amen.</em></p>
 <div class="faq-list">
   <div class="faq-item">
     <h3>What does “a soft answer turneth away wrath” mean?</h3>
-    <p>It means that a gentle response can calm an angry person, while a harsh response tends to make things worse. It is practical advice for handling conflict.</p>
+    <p>It means that a gentle response can calm an angry person, while a harsh response tends to make things worse. It is practical advice for handling conflict. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
   </div>
   <div class="faq-item">
     <h3>Does speaking gently mean I cannot disagree?</h3>

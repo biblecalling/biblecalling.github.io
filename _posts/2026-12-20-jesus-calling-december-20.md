@@ -80,7 +80,7 @@ author: "Jesus Calling Editorial Team"
   <div class="faq-item">
     <h3>Why is love an Advent theme?</h3>
     <div class="faq-answer">
-      <p>Because the incarnation of Jesus is the ultimate, visible proof of God's covenant love moving across eternity to rescue and redeem humanity.</p>
+      <p>Because the incarnation of Jesus is the ultimate, visible proof of God's covenant love moving across eternity to rescue and redeem humanity. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
     </div>
   </div>
   <div class="faq-item">

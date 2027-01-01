@@ -88,6 +88,8 @@ Psalm 23 adds a tender detail: the Shepherd *maketh* His sheep lie down. In a cu
 
 {% include cta-journal-bottom.html %}
 
+If you prefer audio, you can also explore the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.
+
 ## Frequently Asked Questions
 
 ### What does it mean to be "heavy laden" in Matthew 11:28?

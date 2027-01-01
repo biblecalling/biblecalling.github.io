@@ -70,7 +70,7 @@ author: "Jesus Calling Editorial Team"
   <div class="faq-item">
     <h3>Does kindness mean ignoring unhealthy behavior?</h3>
     <div class="faq-answer">
-      <p>No. Kindness can include wise boundaries.</p>
+      <p>No. Kindness can include wise boundaries. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
     </div>
   </div>
   <div class="faq-item">

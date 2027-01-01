@@ -90,7 +90,7 @@ Amen.</em></p>
 <div class="faq-list">
   <div class="faq-item">
     <h3>What does “heavy laden” mean in Matthew 11:28?</h3>
-    <p>It means loaded down with a burden. It describes someone carrying more than they can manage, whether that is hard work, worry, guilt, or sorrow.</p>
+    <p>It means loaded down with a burden. It describes someone carrying more than they can manage, whether that is hard work, worry, guilt, or sorrow. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
   </div>
   <div class="faq-item">
     <h3>Does Jesus mean we should do nothing?</h3>

@@ -60,6 +60,8 @@ Which voices have been loudest in my head lately, and do they sound like Jesus?
 
 {% include cta-journal-bottom.html %}
 
+If you prefer audio, you can also explore the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.
+
 ## Frequently Asked Questions
 
 ### How can I be sure I'm hearing God and not myself?

@@ -70,7 +70,7 @@ author: "Jesus Calling Editorial Team"
   <div class="faq-item">
     <h3>How much should I give?</h3>
     <div class="faq-answer">
-      <p>Pray, plan, and give from the heart without pressure.</p>
+      <p>Pray, plan, and give from the heart without pressure. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
     </div>
   </div>
   <div class="faq-item">

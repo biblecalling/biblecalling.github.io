@@ -57,7 +57,7 @@ author: "Bible Calling Editorial Team"
 <div class="faq-list">
   <div class="faq-item">
     <h3>What is the message of this Jesus Calling Dec 27 reflection?</h3>
-    <p>Meeting Christ can change the way we live our normal routines.</p>
+    <p>Meeting Christ can change the way we live our normal routines. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
   </div>
   <div class="faq-item">
     <h3>Why did the shepherds praise God?</h3>

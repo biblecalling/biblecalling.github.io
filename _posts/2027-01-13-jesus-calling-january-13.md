@@ -96,7 +96,7 @@ Amen.</em></p>
 <div class="faq-list">
   <div class="faq-item">
     <h3>Does forgiving someone mean what they did was okay?</h3>
-    <p>No. Forgiveness acknowledges that a wrong was done and chooses to release the person from a debt. It does not excuse the behavior.</p>
+    <p>No. Forgiveness acknowledges that a wrong was done and chooses to release the person from a debt. It does not excuse the behavior. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
   </div>
   <div class="faq-item">
     <h3>Do I have to reconcile with someone I forgive?</h3>

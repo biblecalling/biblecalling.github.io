@@ -88,6 +88,8 @@ A lantern held on a dark trail does not light the entire journey at once—it il
 
 {% include cta-journal-bottom.html %}
 
+If you prefer audio, you can also explore the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.
+
 ## Frequently Asked Questions
 
 ### How can I distinguish God's guidance from my own personal desires?

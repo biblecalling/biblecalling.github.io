@@ -93,7 +93,7 @@ Amen.</em></p>
 <div class="faq-list">
   <div class="faq-item">
     <h3>Is work a result of the fall?</h3>
-    <p>Not entirely. Genesis 2:15 shows that God gave Adam work in the garden before the fall. What changed after the fall was that work became harder and more tiring.</p>
+    <p>Not entirely. Genesis 2:15 shows that God gave Adam work in the garden before the fall. What changed after the fall was that work became harder and more tiring. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
   </div>
   <div class="faq-item">
     <h3>What does “do it heartily, as to the Lord” mean?</h3>

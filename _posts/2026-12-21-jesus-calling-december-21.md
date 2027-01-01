@@ -80,7 +80,7 @@ author: "Jesus Calling Editorial Team"
   <div class="faq-item">
     <h3>What is a "longest night" or "Blue Christmas" service?</h3>
     <div class="faq-answer">
-      <p>A quiet church gathering held around the winter solstice that offers space for lament, healing, and solace for those grieving or struggling during the holidays.</p>
+      <p>A quiet church gathering held around the winter solstice that offers space for lament, healing, and solace for those grieving or struggling during the holidays. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
     </div>
   </div>
   <div class="faq-item">

@@ -72,7 +72,7 @@ author: "Jesus Calling Editorial Team"
   <div class="faq-item">
     <h3>What if the other person won't make peace?</h3>
     <div class="faq-answer">
-      <p>You cannot force reconciliation where the other party refuses it. You can still act with grace, maintain healthy biblical boundaries, and maintain peace in your own soul before God.</p>
+      <p>You cannot force reconciliation where the other party refuses it. You can still act with grace, maintain healthy biblical boundaries, and maintain peace in your own soul before God. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
     </div>
   </div>
   <div class="faq-item">

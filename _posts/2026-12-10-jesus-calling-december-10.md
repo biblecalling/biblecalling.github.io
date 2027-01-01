@@ -70,7 +70,7 @@ author: "Jesus Calling Editorial Team"
   <div class="faq-item">
     <h3>Is it okay to feel sad at Christmas?</h3>
     <div class="faq-answer">
-      <p>Yes. If sadness persists or feels overwhelming, please talk to a counselor or doctor.</p>
+      <p>Yes. If sadness persists or feels overwhelming, please talk to a counselor or doctor. You can also listen to the <a href="https://link.amazon/B0dUNlPoH" target="_blank" rel="sponsored nofollow noopener" style="text-decoration: underline;">Jesus Calling audiobook on Amazon</a>.</p>
     </div>
   </div>
   <div class="faq-item">
