@@ -51,6 +51,8 @@ author: "Bible Calling Editorial Team"
 
 {% include cta-journal-bottom.html %}
 
+{% include cta-audible-prayer.html %}
+
 <h2>Frequently Asked Questions</h2>
 <div class="faq-list">
   <div class="faq-item">
