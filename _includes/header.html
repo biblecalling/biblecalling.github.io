@@ -87,6 +87,23 @@
           </div>
         </li>
         <li><a href="{{ site.baseurl }}/categories/jesus-calling/" {% if page.url contains '/categories/jesus-calling/' %}class="active" aria-current="page"{% endif %}>Jesus Calling</a></li>
+        <li class="nav-item-dropdown">
+          <div class="nav-dropdown-trigger-wrap">
+            <a href="{{ site.baseurl }}/god-calling/" {% if page.url contains '/god-calling' %}class="active" aria-current="page"{% endif %}>God Calling</a>
+          </div>
+          <div class="nav-dropdown-menu" style="min-width: 220px;">
+            <div class="nav-dropdown-hubs">
+              <a href="{{ site.baseurl }}/god-calling/" class="nav-dropdown-hub-link">
+                <strong>God Calling Hub</strong>
+                <span class="nav-hub-subtext">All God Calling Series</span>
+              </a>
+              <a href="{{ site.baseurl }}/god-calling-january/" class="nav-dropdown-hub-link">
+                <strong>January 2027 Guide</strong>
+                <span class="nav-hub-subtext">January 1–10 Reflections</span>
+              </a>
+            </div>
+          </div>
+        </li>
         <li><a href="{{ site.baseurl }}/bible/" {% if page.url contains '/bible/' or page.url contains '/categories/bible/' or page.url contains '/categories/bible-study/' %}class="active" aria-current="page"{% endif %}>Bible</a></li>
         <li class="nav-item-dropdown" id="nav-item-prayer">
           <div class="nav-dropdown-trigger-wrap">
