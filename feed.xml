@@ -14,7 +14,8 @@ layout: null
     <name>{{ site.author.name }}</name>
     <email>{{ site.author.email }}</email>
   </author>
-  {% for post in site.posts limit: 20 %}
+  {% assign published_posts = site.posts | where_exp: "p", "p.date <= site.time" %}
+  {% for post in published_posts limit: 20 %}
   <entry>
     <title type="html">{{ post.title | xml_escape }}</title>
     <link href="{{ site.url }}{{ post.url }}" rel="alternate" type="text/html" title="{{ post.title | xml_escape }}"/>

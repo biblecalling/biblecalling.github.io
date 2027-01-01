@@ -14,3 +14,12 @@
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
 </IfModule>
+
+# Protect cron/ logs, config, and dispatcher from direct public browser access
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^cron/(dispatch-log\.json|config\.php)$ - [F,L]
+</IfModule>
+<FilesMatch "^(dispatch-log\.json|config\.php)$">
+  Require all denied
+</FilesMatch>
