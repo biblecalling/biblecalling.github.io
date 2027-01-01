@@ -225,7 +225,8 @@ layout: default
     </div>
 
     <div class="posts-grid">
-      {% for post in site.posts limit: 9 %}
+      {% assign latest_asc = site.posts | where_exp: "p", "p.url contains '/jesus-calling-january-'" | reverse %}
+      {% for post in latest_asc limit: 9 %}
         {% include post-card.html post=post %}
       {% endfor %}
     </div>
