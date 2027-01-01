@@ -36,6 +36,8 @@
     const config = window.JESUS_CALLING_PUSH_CONFIG || {};
     const storageKey = config.storageKey || 'jesuscalling_push_subscribed';
     const dismissedKey = config.dismissedKey || 'jesuscalling_push_prompt_dismissed';
+    const dismissedAtKey = dismissedKey + '_at';
+    const THIRTY_DAYS_MS = 30 * 24 * 60 * 60 * 1000;
 
     const modal = document.getElementById('push-subscribe-modal');
     const backdrop = document.getElementById('push-modal-backdrop');
@@ -87,6 +89,7 @@
     function handleDisable() {
       // Remember choice so popup does not appear on future visits/refreshes
       localStorage.setItem(dismissedKey, 'true');
+      localStorage.setItem(dismissedAtKey, String(Date.now()));
       closeModal();
     }
 
@@ -94,6 +97,7 @@
       // If visitor closes the modal without subscribing, remember dismissal choice
       if (localStorage.getItem(storageKey) !== 'true') {
         localStorage.setItem(dismissedKey, 'true');
+      localStorage.setItem(dismissedAtKey, String(Date.now()));
       }
       closeModal();
     }
@@ -192,7 +196,7 @@
       });
     }
 
-    // Auto-invitation check on page ready
+    // Auto-invitation check on page ready (non-intrusive: 45s OR 50% scroll, 30-day suppression)
     function checkAutoInvitation() {
       // 1. Browser compatibility check
       if (!isPushSupported) return;
@@ -203,11 +207,33 @@
       // 3. Do not prompt if already subscribed
       if (localStorage.getItem(storageKey) === 'true') return;
 
-      // 4. Do not prompt if visitor previously selected Disable or dismissed
-      if (localStorage.getItem(dismissedKey) === 'true') return;
+      // 4. Do not prompt if visitor previously selected Disable or dismissed within 30 days
+      const dismissedAt = parseInt(localStorage.getItem(dismissedAtKey) || '0', 10);
+      if (localStorage.getItem(dismissedKey) === 'true') {
+        if (!dismissedAt || (Date.now() - dismissedAt) < THIRTY_DAYS_MS) return;
+      }
 
-      // 5. Display clean mobile-friendly invitation popup immediately on page ready
-      openModal(true);
+      // 5. Trigger only after 45s on page OR 50% scroll depth (whichever comes first)
+      let triggered = false;
+      let timerId = null;
+
+      function triggerOnce() {
+        if (triggered) return;
+        triggered = true;
+        if (timerId) clearTimeout(timerId);
+        window.removeEventListener('scroll', onScroll);
+        openModal(true);
+      }
+
+      function onScroll() {
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        if (docHeight > 0 && (window.scrollY / docHeight) >= 0.5) {
+          triggerOnce();
+        }
+      }
+
+      timerId = setTimeout(triggerOnce, 45000);
+      window.addEventListener('scroll', onScroll, { passive: true });
     }
 
     // Subscribe handler
@@ -233,6 +259,7 @@
           setLoading(false, subscribeBtn, 'Enable Notifications');
           if (permission === 'denied') {
             localStorage.setItem(dismissedKey, 'true');
+      localStorage.setItem(dismissedAtKey, String(Date.now()));
             showMessage('Notification permission was blocked in your browser settings. You can enable notifications in browser site permissions.', 'warning');
           } else {
             showMessage('Notification permission was not granted.', 'info');
@@ -277,6 +304,7 @@
 
         localStorage.setItem(storageKey, 'true');
         localStorage.setItem(dismissedKey, 'true');
+      localStorage.setItem(dismissedAtKey, String(Date.now()));
         showMessage('You are now subscribed! Your daily devotional will arrive at 8:00 AM US Eastern.', 'success');
         await checkCurrentSubscriptionStatus();
 
@@ -318,6 +346,7 @@
 
         localStorage.removeItem(storageKey);
         localStorage.setItem(dismissedKey, 'true');
+      localStorage.setItem(dismissedAtKey, String(Date.now()));
         showMessage('You have unsubscribed from daily devotionals.', 'info');
         await checkCurrentSubscriptionStatus();
       } catch (err) {
